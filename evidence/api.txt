@@ -1,0 +1,18 @@
+$ POST through Ingress
+HTTP/1.1 200 OK
+Date: Wed, 02 Dec 2026 12:44:35 GMT
+Content-Type: application/json
+Content-Length: 213
+Connection: keep-alive
+
+{"count":73043,"samples":50,"rolling_average":546.6118,"std_dev":123.61412709832155,"prediction_before_event":538.3743,"z_score":3.1984312495317924,"anomaly":true,"ready":true,"pod":"go-service-5d87c5f8c9-fxxf8"}
+
+$ GET /analyze through Ingress
+HTTP/1.1 200 OK
+Date: Wed, 02 Dec 2026 12:44:35 GMT
+Content-Type: application/json
+Content-Length: 231
+Connection: keep-alive
+X-Cache: HIT
+
+{"count":75339,"samples":50,"rolling_average":512.0257200000001,"std_dev":65.57900941949032,"prediction_before_event":512.8860999999999,"z_score":-0.4265341553028787,"anomaly":false,"ready":true,"pod":"go-service-5d87c5f8c9-5zkpz"}

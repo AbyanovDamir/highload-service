@@ -1,0 +1,16 @@
+NAME                                                         READY   STATUS    RESTARTS      AGE     IP            NODE               NOMINATED NODE   READINESS GATES
+pod/alertmanager-monitoring-kube-prometheus-alertmanager-0   2/2     Running   6 (24m ago)   5h26m   10.244.0.81   damir-virtualbox   <none>           <none>
+pod/go-service-5d87c5f8c9-5zkpz                              1/1     Running   3 (24m ago)   5h35m   10.244.0.77   damir-virtualbox   <none>           <none>
+pod/go-service-5d87c5f8c9-bvhgq                              1/1     Running   0             6m59s   10.244.0.86   damir-virtualbox   <none>           <none>
+pod/go-service-5d87c5f8c9-fczzq                              1/1     Running   0             6m44s   10.244.0.87   damir-virtualbox   <none>           <none>
+pod/go-service-5d87c5f8c9-fxxf8                              1/1     Running   3 (24m ago)   5h6m    10.244.0.73   damir-virtualbox   <none>           <none>
+pod/go-service-5d87c5f8c9-q6pw8                              1/1     Running   0             6m59s   10.244.0.85   damir-virtualbox   <none>           <none>
+pod/monitoring-grafana-6b6f7f7846-92qxf                      3/3     Running   9 (23m ago)   5h20m   10.244.0.78   damir-virtualbox   <none>           <none>
+pod/monitoring-kube-prometheus-operator-b9f8588d5-5m2nw      1/1     Running   4             5h27m   10.244.0.76   damir-virtualbox   <none>           <none>
+pod/monitoring-kube-state-metrics-695ffc9b5b-th7s4           1/1     Running   3 (24m ago)   5h27m   10.244.0.75   damir-virtualbox   <none>           <none>
+pod/monitoring-prometheus-node-exporter-rshlt                1/1     Running   3 (24m ago)   5h27m   10.0.3.15     damir-virtualbox   <none>           <none>
+pod/prometheus-monitoring-kube-prometheus-prometheus-0       2/2     Running   6 (24m ago)   5h26m   10.244.0.74   damir-virtualbox   <none>           <none>
+pod/redis-master-0                                           1/1     Running   3 (24m ago)   5h35m   10.244.0.80   damir-virtualbox   <none>           <none>
+
+NAME                                             REFERENCE               TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/go-service   Deployment/go-service   cpu: 55%/70%   2         5         5          5h35m

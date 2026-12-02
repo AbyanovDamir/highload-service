@@ -1,0 +1,160 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon  25.93MB
+Step 1/5 : FROM scratch
+ ---> 
+Step 2/5 : COPY service-linux /service
+ ---> Using cache
+ ---> 0ba9b78ec595
+Step 3/5 : USER 65532:65532
+ ---> Using cache
+ ---> 60be6c9711ac
+Step 4/5 : EXPOSE 8080 6060
+ ---> Using cache
+ ---> 8a7224016971
+Step 5/5 : ENTRYPOINT ["/service"]
+ ---> Using cache
+ ---> 7d7e6206a5c1
+Successfully built 7d7e6206a5c1
+Successfully tagged go-service:1.5
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon  25.93MB
+Step 1/4 : FROM scratch
+ ---> 
+Step 2/4 : COPY load-linux /load
+ ---> Using cache
+ ---> 91e5cdfaeea6
+Step 3/4 : USER 65532:65532
+ ---> Using cache
+ ---> f9c9c13708a6
+Step 4/4 : ENTRYPOINT ["/load"]
+ ---> Using cache
+ ---> 911cede879cc
+Successfully built 911cede879cc
+Successfully tagged highload-load:1.2
+namespace/highload configured
+* metrics-server is an addon maintained by Kubernetes. For any concerns contact minikube on GitHub.
+You can view the list of minikube maintainers at: https://github.com/kubernetes/minikube/blob/master/OWNERS
+  - Используется образ registry.k8s.io/metrics-server/metrics-server:v0.7.2
+* The 'metrics-server' addon is enabled
+deployment.apps/metrics-server patched (no change)
+namespace/ingress-nginx unchanged
+serviceaccount/ingress-nginx unchanged
+serviceaccount/ingress-nginx-admission unchanged
+role.rbac.authorization.k8s.io/ingress-nginx unchanged
+role.rbac.authorization.k8s.io/ingress-nginx-admission unchanged
+clusterrole.rbac.authorization.k8s.io/ingress-nginx unchanged
+clusterrole.rbac.authorization.k8s.io/ingress-nginx-admission unchanged
+rolebinding.rbac.authorization.k8s.io/ingress-nginx unchanged
+rolebinding.rbac.authorization.k8s.io/ingress-nginx-admission unchanged
+clusterrolebinding.rbac.authorization.k8s.io/ingress-nginx unchanged
+clusterrolebinding.rbac.authorization.k8s.io/ingress-nginx-admission unchanged
+configmap/ingress-nginx-controller unchanged
+service/ingress-nginx-controller unchanged
+service/ingress-nginx-controller-admission unchanged
+deployment.apps/ingress-nginx-controller configured
+job.batch/ingress-nginx-admission-create unchanged
+job.batch/ingress-nginx-admission-patch unchanged
+ingressclass.networking.k8s.io/nginx unchanged
+validatingwebhookconfiguration.admissionregistration.k8s.io/ingress-nginx-admission configured
+deployment "ingress-nginx-controller" successfully rolled out
+Release "redis" has been upgraded. Happy Helming!
+NAME: redis
+LAST DEPLOYED: Wed Dec  2 10:17:40 2026
+NAMESPACE: highload
+STATUS: deployed
+REVISION: 2
+TEST SUITE: None
+NOTES:
+CHART NAME: redis
+CHART VERSION: 20.11.3
+APP VERSION: 7.4.2
+
+Did you know there are enterprise versions of the Bitnami catalog? For enhanced secure software supply chain features, unlimited pulls from Docker, LTS support, or application customization, see Bitnami Premium or Tanzu Application Catalog. See https://www.arrow.com/globalecs/na/vendors/bitnami for more information.
+
+** Please be patient while the chart is being deployed **
+
+Redis&reg; can be accessed via port 6379 on the following DNS name from within your cluster:
+
+    redis-master.highload.svc.cluster.local
+
+
+
+To connect to your Redis&reg; server:
+
+1. Run a Redis&reg; pod that you can use as a client:
+
+   kubectl run --namespace highload redis-client --restart='Never'  --image docker.io/library/redis:7.4.2-alpine --command -- sleep infinity
+
+   Use the following command to attach to the pod:
+
+   kubectl exec --tty -i redis-client \
+   --namespace highload -- bash
+
+2. Connect using the Redis&reg; CLI:
+   redis-cli -h redis-master
+
+To connect to your database from outside the cluster execute the following commands:
+
+    kubectl port-forward --namespace highload svc/redis-master 6379:6379 &
+    redis-cli -h 127.0.0.1 -p 6379
+
+WARNING: There are "resources" sections in the chart not set. Using "resourcesPreset" is not recommended for production. For production installations, please set the following values according to your workload needs:
+  - replica.resources
++info https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
+
+⚠ SECURITY WARNING: Original containers have been substituted. This Helm chart was designed, tested, and validated on multiple platforms using a specific set of Bitnami and Tanzu Application Catalog containers. Substituting other containers is likely to cause degraded security and performance, broken chart features, and missing environment variables.
+
+Substituted images detected:
+  - docker.io/library/redis:7.4.2-alpine
+
+⚠ SECURITY WARNING: Verifying original container images was skipped. Please note this Helm chart was designed, tested, and validated on multiple platforms using a specific set of Bitnami and Tanzu Application Catalog containers. Substituting other containers is likely to cause degraded security and performance, broken chart features, and missing environment variables.
+namespace/highload configured
+configmap/go-service unchanged
+deployment.apps/go-service unchanged
+service/go-service unchanged
+horizontalpodautoscaler.autoscaling/go-service unchanged
+ingress.networking.k8s.io/go-service created
+Release "monitoring" does not exist. Installing it now.
+NAME: monitoring
+LAST DEPLOYED: Wed Dec  2 10:18:37 2026
+NAMESPACE: highload
+STATUS: deployed
+REVISION: 1
+NOTES:
+kube-prometheus-stack has been installed. Check its status by running:
+  kubectl --namespace highload get pods -l "release=monitoring"
+
+Get Grafana 'admin' user password by running:
+
+  kubectl --namespace highload get secrets monitoring-grafana -o jsonpath="{.data.admin-password}" | base64 -d ; echo
+
+Access Grafana local instance:
+
+  export POD_NAME=$(kubectl --namespace highload get pod -l "app.kubernetes.io/name=grafana,app.kubernetes.io/instance=monitoring" -oname)
+  kubectl --namespace highload port-forward $POD_NAME 3000
+
+Visit https://github.com/prometheus-operator/kube-prometheus for instructions on how to create & configure Alertmanager and Prometheus instances using the Operator.
+servicemonitor.monitoring.coreos.com/go-service created
+prometheusrule.monitoring.coreos.com/go-service created
+configmap/highload-dashboards created
+deployment "go-service" successfully rolled out
+deployment "ingress-nginx-controller" successfully rolled out
+NAME                                                         READY   STATUS    RESTARTS      AGE
+pod/alertmanager-monitoring-kube-prometheus-alertmanager-0   2/2     Running   0             3m
+pod/go-service-5d87c5f8c9-5zkpz                              1/1     Running   0             11m
+pod/go-service-5d87c5f8c9-dbrdj                              1/1     Running   0             11m
+pod/monitoring-grafana-7bcf574d9b-kxbx5                      3/3     Running   1 (39s ago)   4m2s
+pod/monitoring-kube-prometheus-operator-b9f8588d5-5m2nw      1/1     Running   0             4m2s
+pod/monitoring-kube-state-metrics-695ffc9b5b-th7s4           1/1     Running   0             4m2s
+pod/monitoring-prometheus-node-exporter-rshlt                1/1     Running   0             4m2s
+pod/prometheus-monitoring-kube-prometheus-prometheus-0       2/2     Running   0             2m54s
+pod/redis-master-0                                           1/1     Running   0             12m
+
+NAME                                             REFERENCE               TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/go-service   Deployment/go-service   cpu: 24%/70%   2         5         2          11m

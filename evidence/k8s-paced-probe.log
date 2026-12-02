@@ -1,0 +1,20 @@
+[2026-12-02 14:36:42,631] damir-virtualbox/INFO/locust.main: Run time limit set to 30 seconds
+[2026-12-02 14:36:42,631] damir-virtualbox/INFO/locust.main: Starting Locust 
+[2026-12-02 14:36:42,634] damir-virtualbox/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-12-02 14:36:42,635] damir-virtualbox/INFO/locust.runners: Ramping to 520 users at a rate of 520.00 per second
+[2026-12-02 14:36:42,759] damir-virtualbox/INFO/locust.runners: All users spawned: {"MetricsUser": 520} (520 total users)
+[2026-12-02 14:37:11,958] damir-virtualbox/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-02 14:37:12,607] damir-virtualbox/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /ingest                                                                        15104     0(0.00%) |    166       0    1430    110 |  504.67        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     15104     0(0.00%) |    166       0    1430    110 |  504.67        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /ingest                                                                               110    170    210    240    420    590    700   1100   1400   1400   1400  15104
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            110    170    210    240    420    590    700   1100   1400   1400   1400  15104
+

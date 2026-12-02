@@ -1,0 +1,72 @@
+{
+   "schemaVersion": 2,
+   "mediaType": "application/vnd.docker.distribution.manifest.list.v2+json",
+   "manifests": [
+      {
+         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+         "size": 3044,
+         "digest": "sha256:1d988b04a9476119cdbc2025ba58f6eec19554caf36edb43c357ff412d07e990",
+         "platform": {
+            "architecture": "amd64",
+            "os": "linux"
+         }
+      },
+      {
+         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+         "size": 3042,
+         "digest": "sha256:e99ffe32373711f3392259a46f2c83963c5b7622f383cadf3fe7f8273f728c3d",
+         "platform": {
+            "architecture": "arm",
+            "os": "linux",
+            "variant": "v7"
+         }
+      },
+      {
+         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+         "size": 3043,
+         "digest": "sha256:313adb872febec3a5740969d5bf1b1df0d222f8fa06675f34db5a7fc437356a1",
+         "platform": {
+            "architecture": "arm64",
+            "os": "linux"
+         }
+      },
+      {
+         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+         "size": 3043,
+         "digest": "sha256:30b6d454817dfd8170a2df4f7f5fe38f369268c191f357e950f8767baecc5781",
+         "platform": {
+            "architecture": "ppc64le",
+            "os": "linux"
+         }
+      },
+      {
+         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+         "size": 3043,
+         "digest": "sha256:6a2f7b970e802a55c3965b0ce96323833a4323ebb0fd5dd5049e153d5fe0a24d",
+         "platform": {
+            "architecture": "s390x",
+            "os": "linux"
+         }
+      },
+      {
+         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+         "size": 1292,
+         "digest": "sha256:4e115a41da842a377cb7680b8e13f6f02f5fccf131ca0bd49f7bdff8dc78de19",
+         "platform": {
+            "architecture": "amd64",
+            "os": "windows",
+            "os.version": "10.0.17763.6293"
+         }
+      },
+      {
+         "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+         "size": 1292,
+         "digest": "sha256:b0796f3ef74302ccfd84e7f0f42c5e3221b0618c44d2359084797e7fe3e41542",
+         "platform": {
+            "architecture": "amd64",
+            "os": "windows",
+            "os.version": "10.0.20348.2700"
+         }
+      }
+   ]
+}

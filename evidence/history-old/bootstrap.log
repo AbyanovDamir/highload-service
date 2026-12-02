@@ -1,0 +1,54 @@
+/usr/local/bin/helm
+* [highload] minikube v1.35.0 on Ubuntu 24.04 (vbox/amd64)
+! minikube skips various validations when --force is supplied; this may lead to unexpected behavior
+! Specified Kubernetes version 1.32.2 is newer than the newest supported version: v1.32.0. Use `minikube config defaults kubernetes-version` for details.
+! Specified Kubernetes version 1.32.2 not found in Kubernetes version list
+* Searching the internet for Kubernetes version...
+* minikube 1.39.0 is available! Download it: https://github.com/kubernetes/minikube/releases/tag/v1.39.0
+* To disable this notice, run: 'minikube config set WantUpdateNotification false'
+
+* Kubernetes version 1.32.2 found in GitHub version list
+* Using the docker driver based on existing profile
+* The "docker" driver should not be used with root privileges. If you wish to continue as root, use --force.
+* If you are running minikube within a VM, consider using --driver=none:
+*   https://minikube.sigs.k8s.io/docs/reference/drivers/none/
+* Tip: To remove this root owned cluster, run: sudo minikube delete -p highload
+* Starting "highload" primary control-plane node in "highload" cluster
+* Pulling base image v0.0.46 ...
+* Downloading Kubernetes v1.32.2 preload ...
+* Updating the running docker "highload" container ...
+! Failing to connect to https://registry.k8s.io/ from both inside the minikube container and host machine
+* To pull new external images, you may need to configure a proxy: https://minikube.sigs.k8s.io/docs/reference/networking/proxy/
+* Preparing Kubernetes v1.32.2 on Docker 27.4.1 ...
+  - Generating certificates and keys ...
+  - Booting up control plane ...
+  - Configuring RBAC rules ...
+* Configuring bridge CNI (Container Networking Interface) ...
+* Verifying Kubernetes components...
+  - Using image gcr.io/k8s-minikube/storage-provisioner:v5
+* Enabled addons: storage-provisioner, default-storageclass
+* Done! kubectl is now configured to use "highload" cluster and "default" namespace by default
+* metrics-server is an addon maintained by Kubernetes. For any concerns contact minikube on GitHub.
+You can view the list of minikube maintainers at: https://github.com/kubernetes/minikube/blob/master/OWNERS
+  - Using image registry.k8s.io/metrics-server/metrics-server:v0.7.2
+* The 'metrics-server' addon is enabled
+* ingress is an addon maintained by Kubernetes. For any concerns contact minikube on GitHub.
+You can view the list of minikube maintainers at: https://github.com/kubernetes/minikube/blob/master/OWNERS
+  - Using image registry.k8s.io/ingress-nginx/kube-webhook-certgen:v1.4.4
+  - Using image registry.k8s.io/ingress-nginx/controller:v1.11.3
+  - Using image registry.k8s.io/ingress-nginx/kube-webhook-certgen:v1.4.4
+* Verifying ingress addon...
+
+X Exiting due to MK_ADDON_ENABLE: enable failed: run callbacks: running callbacks: [waiting for app.kubernetes.io/name=ingress-nginx pods: context deadline exceeded]
+* 
+╭─────────────────────────────────────────────────────────────────────────────────────────────╮
+│                                                                                             │
+│    * If the above advice does not help, please let us know:                                 │
+│      https://github.com/kubernetes/minikube/issues/new/choose                               │
+│                                                                                             │
+│    * Please run `minikube logs --file=logs.txt` and attach logs.txt to the GitHub issue.    │
+│    * Please also attach the following file to the GitHub issue:                             │
+│    * - /root/highload-tmp/minikube_addons_5e63cb8ceb2e7e06e33b8dd7a9dcbebc0ad5ec5a_0.log    │
+│                                                                                             │
+╰─────────────────────────────────────────────────────────────────────────────────────────────╯
+

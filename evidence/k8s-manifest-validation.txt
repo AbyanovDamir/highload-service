@@ -1,0 +1,6 @@
+namespace/highload unchanged (server dry run)
+configmap/go-service unchanged (server dry run)
+deployment.apps/go-service configured (server dry run)
+service/go-service unchanged (server dry run)
+horizontalpodautoscaler.autoscaling/go-service unchanged (server dry run)
+ingress.networking.k8s.io/go-service unchanged (server dry run)

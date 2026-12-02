@@ -1,0 +1,40 @@
+bash -n setup-vm.sh: PASS
+bash -n deploy.sh: PASS
+bash -n load/run.sh: PASS
+bash -n load/cache-benchmark.sh: PASS
+bash -n tools/observe.sh: PASS
+namespace/highload unchanged (server dry run)
+configmap/go-service unchanged (server dry run)
+deployment.apps/go-service unchanged (server dry run)
+service/go-service configured (server dry run)
+horizontalpodautoscaler.autoscaling/go-service configured (server dry run)
+ingress.networking.k8s.io/go-service configured (server dry run)
+servicemonitor.monitoring.coreos.com/go-service unchanged (server dry run)
+prometheusrule.monitoring.coreos.com/go-service unchanged (server dry run)
+configmap/highload-dashboards unchanged (server dry run)
+==> Linting charts/redis-20.11.3.tgz
+
+1 chart(s) linted, 0 chart(s) failed
+==> Linting charts/kube-prometheus-stack-69.8.2.tgz
+
+1 chart(s) linted, 0 chart(s) failed
+NAME                                                         READY   STATUS    RESTARTS       AGE
+pod/alertmanager-monitoring-kube-prometheus-alertmanager-0   2/2     Running   8 (34m ago)    11h
+pod/go-service-5d87c5f8c9-5zkpz                              1/1     Running   4 (34m ago)    11h
+pod/go-service-5d87c5f8c9-fxxf8                              1/1     Running   4 (34m ago)    11h
+pod/monitoring-grafana-6b6f7f7846-92qxf                      3/3     Running   12 (34m ago)   11h
+pod/monitoring-kube-prometheus-operator-b9f8588d5-5m2nw      1/1     Running   5 (34m ago)    11h
+pod/monitoring-kube-state-metrics-695ffc9b5b-th7s4           1/1     Running   5              11h
+pod/monitoring-prometheus-node-exporter-rshlt                1/1     Running   4 (34m ago)    11h
+pod/prometheus-monitoring-kube-prometheus-prometheus-0       2/2     Running   8 (34m ago)    11h
+pod/redis-master-0                                           1/1     Running   4 (34m ago)    11h
+
+NAME                                             REFERENCE               TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/go-service   Deployment/go-service   cpu: 19%/70%   2         5         2          11h
+Ingress health: HTTP 200
+{
+  "database": "ok",
+  "version": "11.5.2",
+  "commit": "598e0338d5374d6bc404b02a58094132c5eeceb8"
+}
+2026-12-02T21:49:01+03:00

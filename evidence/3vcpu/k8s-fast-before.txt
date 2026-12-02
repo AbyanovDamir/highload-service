@@ -1,0 +1,5 @@
+NAME                         READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/go-service   2/2     2            2           44m
+
+NAME                                             REFERENCE               TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/go-service   Deployment/go-service   cpu: 16%/70%   2         5         2          44m

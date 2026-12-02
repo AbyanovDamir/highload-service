@@ -1,0 +1,4 @@
+Предыдущий Redis-кэш: медиана среднего 29.99 → 24.41 мс, улучшение 18.6%; цель 20% не достигнута.
+Pair 1: off=29.991ms on=43.693ms errors=0 dropped=0
+Pair 2: off=17.541ms on=14.842ms errors=0 dropped=0
+Pair 3: off=49.053ms on=24.412ms errors=0 dropped=0

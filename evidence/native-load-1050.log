@@ -1,0 +1,30 @@
+elapsed=30s success=31499 errors=0 dropped=0
+elapsed=60s success=62992 errors=0 dropped=0
+elapsed=90s success=94495 errors=0 dropped=0
+elapsed=120s success=125984 errors=0 dropped=0
+elapsed=150s success=157499 errors=0 dropped=0
+elapsed=180s success=188999 errors=0 dropped=0
+elapsed=210s success=220497 errors=0 dropped=0
+elapsed=240s success=251999 errors=0 dropped=0
+elapsed=270s success=283499 errors=0 dropped=0
+{
+  "dropped": 0,
+  "duration_seconds": 300,
+  "elapsed_seconds": 300.007988862,
+  "errors": 0,
+  "host_header": "",
+  "mean_ms": 3.0211880944031884,
+  "method": "POST",
+  "offered": 315000,
+  "p50_ms": 1.756582,
+  "p95_ms": 10.120992,
+  "p99_ms": 22.945174,
+  "status": {
+    "200": 315000
+  },
+  "success": 315000,
+  "success_ratio": 1,
+  "success_rps": 1049.9720397275692,
+  "target_rps": 1050,
+  "url": "http://127.0.0.1:18082/ingest"
+}

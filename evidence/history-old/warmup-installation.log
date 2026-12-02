@@ -1,0 +1,18 @@
+{
+  "dropped": 7457,
+  "duration_seconds": 30,
+  "elapsed_seconds": 36.600958925,
+  "errors": 0,
+  "offered": 15000,
+  "p50_ms": 522.510857,
+  "p95_ms": 1391.887563,
+  "p99_ms": 1714.726579,
+  "status": {
+    "200": 7543
+  },
+  "success": 7543,
+  "success_ratio": 0.5028666666666667,
+  "success_rps": 206.087496654297,
+  "target_rps": 500,
+  "url": "http://go-service.highload.svc.cluster.local/ingest"
+}

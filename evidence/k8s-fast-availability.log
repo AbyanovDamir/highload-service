@@ -1,0 +1,31 @@
+elapsed=30s success=150 errors=0 dropped=0
+elapsed=60s success=300 errors=0 dropped=0
+elapsed=91s success=449 errors=0 dropped=0
+elapsed=121s success=599 errors=0 dropped=0
+elapsed=150s success=750 errors=0 dropped=0
+elapsed=181s success=900 errors=0 dropped=0
+elapsed=210s success=1050 errors=0 dropped=0
+elapsed=240s success=1200 errors=0 dropped=0
+elapsed=270s success=1350 errors=0 dropped=0
+elapsed=300s success=1500 errors=0 dropped=0
+{
+  "dropped": 0,
+  "duration_seconds": 315,
+  "elapsed_seconds": 314.801600331,
+  "errors": 0,
+  "host_header": "",
+  "mean_ms": 14.912327590476202,
+  "method": "GET",
+  "offered": 1575,
+  "p50_ms": 3.150038,
+  "p95_ms": 87.948737,
+  "p99_ms": 171.205009,
+  "status": {
+    "200": 1575
+  },
+  "success": 1575,
+  "success_ratio": 1,
+  "success_rps": 5.003151185838817,
+  "target_rps": 5,
+  "url": "http://10.96.28.66/healthz"
+}

@@ -1,0 +1,21 @@
+{
+  "dropped": 0,
+  "duration_seconds": 10,
+  "elapsed_seconds": 9.987355927,
+  "errors": 0,
+  "host_header": "",
+  "mean_ms": 17.54121675799999,
+  "method": "GET",
+  "offered": 500,
+  "p50_ms": 9.594384,
+  "p95_ms": 61.402443,
+  "p99_ms": 101.232456,
+  "status": {
+    "200": 500
+  },
+  "success": 500,
+  "success_ratio": 1,
+  "success_rps": 50.063300402491,
+  "target_rps": 50,
+  "url": "http://10.244.0.60:8080/analyze?cache=off"
+}

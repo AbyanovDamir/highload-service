@@ -1,0 +1,6 @@
+* text=auto
+*.sh text eol=lf
+*.go text eol=lf
+*.png binary
+*.pprof binary
+*.tgz binary

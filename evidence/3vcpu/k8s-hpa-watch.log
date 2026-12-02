@@ -1,0 +1,13 @@
+2026-12-02T10:38:59+03:00 NAME         REFERENCE               TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+2026-12-02T10:38:59+03:00 go-service   Deployment/go-service   cpu: 14%/70%   2         5         5          27m
+2026-12-02T10:39:03+03:00 go-service   Deployment/go-service   cpu: 15%/70%   2         5         2          27m
+2026-12-02T10:40:04+03:00 go-service   Deployment/go-service   cpu: 217%/70%   2         5         2          28m
+2026-12-02T10:40:19+03:00 go-service   Deployment/go-service   cpu: 217%/70%   2         5         4          28m
+2026-12-02T10:40:34+03:00 go-service   Deployment/go-service   cpu: 217%/70%   2         5         5          29m
+2026-12-02T10:41:04+03:00 go-service   Deployment/go-service   cpu: 225%/70%   2         5         5          29m
+2026-12-02T10:42:04+03:00 go-service   Deployment/go-service   cpu: 104%/70%   2         5         5          30m
+2026-12-02T10:45:08+03:00 go-service   Deployment/go-service   cpu: 292%/70%   2         5         5          33m
+2026-12-02T10:46:10+03:00 go-service   Deployment/go-service   cpu: 306%/70%   2         5         5          34m
+2026-12-02T10:47:11+03:00 go-service   Deployment/go-service   cpu: 300%/70%   2         5         5          35m
+2026-12-02T10:47:57+03:00 go-service   Deployment/go-service   cpu: 285%/70%   2         5         5          36m
+2026-12-02T10:48:58+03:00 go-service   Deployment/go-service   cpu: 303%/70%   2         5         5          37m

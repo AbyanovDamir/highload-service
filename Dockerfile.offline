@@ -1,0 +1,6 @@
+# Build service-linux first with GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build.
+FROM scratch
+COPY service-linux /service
+USER 65532:65532
+EXPOSE 8080 6060
+ENTRYPOINT ["/service"]

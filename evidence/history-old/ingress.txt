@@ -1,0 +1,8 @@
+HTTP/1.1 200 OK
+Date: Mon, 30 Nov 2026 10:11:17 GMT
+Content-Type: application/json
+Content-Length: 135
+Connection: keep-alive
+X-Cache: MISS
+
+{"count":0,"samples":0,"rolling_average":0,"std_dev":0,"prediction_before_event":0,"z_score":0,"anomaly":false,"ready":false,"pod":""}

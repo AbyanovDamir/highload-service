@@ -1,0 +1,29 @@
+elapsed=30s success=27134 errors=25 dropped=2760
+elapsed=60s success=60195 errors=28 dropped=2760
+elapsed=90s success=87752 errors=28 dropped=4527
+elapsed=120s success=117969 errors=28 dropped=6098
+elapsed=150s success=143449 errors=28 dropped=11886
+elapsed=180s success=168132 errors=28 dropped=18613
+elapsed=210s success=178614 errors=28 dropped=39631
+elapsed=240s success=186936 errors=28 dropped=62809
+elapsed=270s success=193671 errors=42 dropped=87560
+{
+  "dropped": 111547,
+  "duration_seconds": 300,
+  "elapsed_seconds": 307.883410752,
+  "errors": 42,
+  "offered": 315000,
+  "p50_ms": 100.130411,
+  "p95_ms": 605.349896,
+  "p99_ms": 1191.87613,
+  "status": {
+    "0": 39,
+    "200": 203411,
+    "503": 3
+  },
+  "success": 203411,
+  "success_ratio": 0.6457492063492063,
+  "success_rps": 660.675414447216,
+  "target_rps": 1050,
+  "url": "http://go-service.highload.svc.cluster.local/ingest"
+}

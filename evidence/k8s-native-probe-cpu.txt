@@ -1,0 +1,10 @@
+NAME                                                     CPU(cores)   MEMORY(bytes)   
+alertmanager-monitoring-kube-prometheus-alertmanager-0   6m           58Mi            
+go-service-5d87c5f8c9-5zkpz                              15m          7Mi             
+go-service-5d87c5f8c9-dbrdj                              14m          7Mi             
+monitoring-grafana-7bcf574d9b-kxbx5                      886m         314Mi           
+monitoring-kube-prometheus-operator-b9f8588d5-5m2nw      7m           78Mi            
+monitoring-kube-state-metrics-695ffc9b5b-th7s4           7m           62Mi            
+monitoring-prometheus-node-exporter-rshlt                7m           26Mi            
+prometheus-monitoring-kube-prometheus-prometheus-0       24m          162Mi           
+redis-master-0                                           27m          25Mi            

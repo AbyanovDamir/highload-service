@@ -1,0 +1,16 @@
+Application scrape targets:
+up http://10.244.0.85:8080/metrics
+up http://10.244.0.86:8080/metrics
+up http://10.244.0.73:8080/metrics
+up http://10.244.0.77:8080/metrics
+up http://10.244.0.87:8080/metrics
+
+Grafana health:
+{
+  "database": "ok",
+  "version": "11.5.2",
+  "commit": "598e0338d5374d6bc404b02a58094132c5eeceb8"
+}
+
+HighAnomalyRate alerts:
+HighAnomalyRate state=active

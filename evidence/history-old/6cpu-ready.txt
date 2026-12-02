@@ -1,0 +1,20 @@
+2026-11-30T18:44:35+03:00
+6
+6
+NAME                                                         READY   STATUS    RESTARTS        AGE
+pod/alertmanager-monitoring-kube-prometheus-alertmanager-0   2/2     Running   2 (15m ago)     5h34m
+pod/go-service-74c59b6b86-9zk7s                              1/1     Running   1               25m
+pod/go-service-74c59b6b86-hcvtv                              1/1     Running   1 (15m ago)     25m
+pod/monitoring-grafana-5f97645f85-747qn                      3/3     Running   3 (8m41s ago)   5h36m
+pod/monitoring-kube-prometheus-operator-b9f8588d5-z28np      1/1     Running   3 (15m ago)     5h36m
+pod/monitoring-kube-state-metrics-695ffc9b5b-lf7j5           1/1     Running   3               5h36m
+pod/monitoring-prometheus-node-exporter-5j6fc                1/1     Running   2 (15m ago)     5h43m
+pod/prometheus-monitoring-kube-prometheus-prometheus-0       2/2     Running   2 (15m ago)     5h13m
+pod/redis-master-0                                           1/1     Running   1               5h50m
+pod/warmup-async                                             0/1     Error     0               31m
+
+NAME                                             REFERENCE               TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/go-service   Deployment/go-service   cpu: 58%/70%   2         5         2          6h10m
+NAME      	NAMESPACE	REVISION	UPDATED                                	STATUS  	CHART                       	APP VERSION
+monitoring	highload 	4       	2026-11-30 13:29:57.053270073 +0300 MSK	deployed	kube-prometheus-stack-69.8.2	v0.80.1    
+redis     	highload 	2       	2026-11-30 12:54:08.626542002 +0300 MSK	deployed	redis-20.11.3               	7.4.2      

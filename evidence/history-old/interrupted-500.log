@@ -1,0 +1,6 @@
+elapsed=30s success=14906 errors=0 dropped=0
+elapsed=60s success=29972 errors=0 dropped=0
+elapsed=90s success=44726 errors=0 dropped=0
+elapsed=120s success=59758 errors=1 dropped=0
+elapsed=150s success=74953 errors=1 dropped=0
+elapsed=180s success=89947 errors=1 dropped=0

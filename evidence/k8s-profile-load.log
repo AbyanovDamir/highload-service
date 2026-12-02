@@ -1,0 +1,21 @@
+{
+  "dropped": 0,
+  "duration_seconds": 25,
+  "elapsed_seconds": 25.107491798,
+  "errors": 0,
+  "host_header": "",
+  "mean_ms": 32.7072674876001,
+  "method": "POST",
+  "offered": 12500,
+  "p50_ms": 4.20206,
+  "p95_ms": 182.57851,
+  "p99_ms": 370.863118,
+  "status": {
+    "200": 12500
+  },
+  "success": 12500,
+  "success_ratio": 1,
+  "success_rps": 497.85936805506464,
+  "target_rps": 500,
+  "url": "http://10.244.0.11:8080/ingest"
+}

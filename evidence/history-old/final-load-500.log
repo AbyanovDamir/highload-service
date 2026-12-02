@@ -1,0 +1,30 @@
+elapsed=30s success=8424 errors=0 dropped=5449
+elapsed=60s success=16701 errors=0 dropped=12192
+elapsed=90s success=26255 errors=0 dropped=17618
+elapsed=120s success=34031 errors=0 dropped=24856
+elapsed=150s success=43308 errors=0 dropped=30630
+elapsed=180s success=54228 errors=0 dropped=34733
+elapsed=210s success=69789 errors=0 dropped=34750
+elapsed=240s success=85090 errors=0 dropped=34750
+elapsed=270s success=100197 errors=0 dropped=34750
+{
+  "dropped": 34750,
+  "duration_seconds": 300,
+  "elapsed_seconds": 300.192380526,
+  "errors": 0,
+  "host_header": "service.local",
+  "mean_ms": 280.14744855637207,
+  "method": "POST",
+  "offered": 150000,
+  "p50_ms": 168.524354,
+  "p95_ms": 930.08399,
+  "p99_ms": 1489.537822,
+  "status": {
+    "200": 115250
+  },
+  "success": 115250,
+  "success_ratio": 0.7683333333333333,
+  "success_rps": 383.92047059308373,
+  "target_rps": 500,
+  "url": "http://ingress-nginx-controller.ingress-nginx.svc.cluster.local/ingest"
+}

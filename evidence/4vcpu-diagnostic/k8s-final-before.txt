@@ -1,0 +1,8 @@
+NAME                                                  READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/go-service                            5/5     5            5           4h34m
+deployment.apps/monitoring-grafana                    1/1     1            1           4h26m
+deployment.apps/monitoring-kube-prometheus-operator   1/1     1            1           4h26m
+deployment.apps/monitoring-kube-state-metrics         1/1     1            1           4h26m
+
+NAME                                             REFERENCE               TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/go-service   Deployment/go-service   cpu: 477%/70%   2         5         4          4h34m

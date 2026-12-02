@@ -1,0 +1,220 @@
+File: service-linux
+Type: cpu
+Time: Nov 30, 2026 at 1:14pm (MSK)
+Duration: 30.06s, Total samples = 2.87s ( 9.55%)
+Showing nodes accounting for 2.35s, 81.88% of 2.87s total
+Dropped 171 nodes (cum <= 0.01s)
+      flat  flat%   sum%        cum   cum%
+     1.12s 39.02% 39.02%      1.12s 39.02%  runtime/internal/syscall.Syscall6
+     0.33s 11.50% 50.52%      0.33s 11.50%  runtime.futex
+     0.06s  2.09% 52.61%      0.06s  2.09%  runtime.nextFreeFast (inline)
+     0.05s  1.74% 54.36%      0.24s  8.36%  runtime.mallocgc
+     0.05s  1.74% 56.10%      0.05s  1.74%  runtime.memmove
+     0.04s  1.39% 57.49%      0.04s  1.39%  runtime.nanotime
+     0.04s  1.39% 58.89%      0.04s  1.39%  strconv.formatBits
+     0.03s  1.05% 59.93%      0.03s  1.05%  runtime.mapaccess1_faststr
+     0.03s  1.05% 60.98%      0.03s  1.05%  runtime.memclrNoHeapPointers
+     0.02s   0.7% 61.67%      0.02s   0.7%  context.(*cancelCtx).Done
+     0.02s   0.7% 62.37%      0.05s  1.74%  encoding/json.(*Decoder).refill
+     0.02s   0.7% 63.07%      0.13s  4.53%  encoding/json.(*encodeState).reflectValue
+     0.02s   0.7% 63.76%      0.02s   0.7%  github.com/prometheus/client_golang/prometheus.(*MetricVec).hashLabelValues
+     0.02s   0.7% 64.46%      0.79s 27.53%  github.com/redis/go-redis/v9.(*baseClient).generalProcessPipeline
+     0.02s   0.7% 65.16%      0.02s   0.7%  internal/poll.(*fdMutex).rwlock
+     0.02s   0.7% 65.85%      0.02s   0.7%  net/textproto.CanonicalMIMEHeaderKey
+     0.02s   0.7% 66.55%      0.07s  2.44%  net/textproto.readMIMEHeader
+     0.02s   0.7% 67.25%      0.02s   0.7%  runtime.(*mspan).writeHeapBitsSmall
+     0.02s   0.7% 67.94%      0.02s   0.7%  runtime.acquireSudog
+     0.02s   0.7% 68.64%      0.02s   0.7%  runtime.gopark
+     0.02s   0.7% 69.34%      0.18s  6.27%  runtime.netpoll
+     0.02s   0.7% 70.03%      0.02s   0.7%  sync.(*poolDequeue).popHead
+     0.02s   0.7% 70.73%      0.02s   0.7%  time.Now
+     0.01s  0.35% 71.08%      0.27s  9.41%  bufio.(*Reader).Peek
+     0.01s  0.35% 71.43%      0.20s  6.97%  bufio.(*Reader).ReadSlice
+     0.01s  0.35% 71.78%      0.02s   0.7%  bytes.(*Buffer).WriteString
+     0.01s  0.35% 72.13%      0.08s  2.79%  encoding/json.(*decodeState).object
+     0.01s  0.35% 72.47%      0.03s  1.05%  encoding/json.floatEncoder.encode
+     0.01s  0.35% 72.82%      0.02s   0.7%  encoding/json.intEncoder
+     0.01s  0.35% 73.17%      0.03s  1.05%  github.com/redis/go-redis/v9.(*Pipeline).Process
+     0.01s  0.35% 73.52%      0.21s  7.32%  github.com/redis/go-redis/v9/internal/proto.(*Reader).ReadString
+     0.01s  0.35% 73.87%      0.32s 11.15%  main.(*Service).Handler.(*Service).observe.func3
+     0.01s  0.35% 74.22%      0.53s 18.47%  net.(*conn).Read
+     0.01s  0.35% 74.56%      0.03s  1.05%  net/http.(*body).Read
+     0.01s  0.35% 74.91%      0.30s 10.45%  net/http.(*conn).readRequest
+     0.01s  0.35% 75.26%      1.43s 49.83%  net/http.(*conn).serve
+     0.01s  0.35% 75.61%      0.04s  1.39%  net/http.(*connReader).abortPendingRead
+     0.01s  0.35% 75.96%      0.10s  3.48%  net/http.(*connReader).backgroundRead
+     0.01s  0.35% 76.31%      0.02s   0.7%  net/http.(*connReader).startBackgroundRead
+     0.01s  0.35% 76.66%      0.35s 12.20%  net/http.checkConnErrorWriter.Write
+     0.01s  0.35% 77.00%      0.03s  1.05%  net/textproto.(*Reader).readContinuedLineSlice
+     0.01s  0.35% 77.35%      0.02s   0.7%  reflect.(*rtype).ptrTo
+     0.01s  0.35% 77.70%      0.05s  1.74%  runtime.(*mcache).refill
+     0.01s  0.35% 78.05%      0.04s  1.39%  runtime.growslice
+     0.01s  0.35% 78.40%      0.03s  1.05%  runtime.makeslice
+     0.01s  0.35% 78.75%      0.02s   0.7%  runtime.mapassign
+     0.01s  0.35% 79.09%      0.22s  7.67%  runtime.park_m
+     0.01s  0.35% 79.44%      0.02s   0.7%  runtime.runtimer
+     0.01s  0.35% 79.79%      0.02s   0.7%  runtime.scanobject
+     0.01s  0.35% 80.14%      0.02s   0.7%  runtime.send
+     0.01s  0.35% 80.49%      0.15s  5.23%  runtime/internal/syscall.EpollWait
+     0.01s  0.35% 80.84%      0.02s   0.7%  strconv.parseFloatPrefix
+     0.01s  0.35% 81.18%      0.02s   0.7%  sync.(*Pool).pin
+     0.01s  0.35% 81.53%      1.27s 44.25%  syscall.Syscall
+     0.01s  0.35% 81.88%      0.49s 17.07%  syscall.read
+         0     0% 81.88%      0.45s 15.68%  bufio.(*Reader).fill
+         0     0% 81.88%      0.90s 31.36%  bufio.(*Writer).Flush
+         0     0% 81.88%      0.04s  1.39%  bufio.(*Writer).Write
+         0     0% 81.88%      0.02s   0.7%  compress/flate.NewWriter (inline)
+         0     0% 81.88%      0.02s   0.7%  compress/gzip.(*Writer).Write
+         0     0% 81.88%      0.04s  1.39%  context.(*cancelCtx).propagateCancel
+         0     0% 81.88%      0.02s   0.7%  context.(*timerCtx).cancel
+         0     0% 81.88%      0.03s  1.05%  context.WithCancel
+         0     0% 81.88%      0.02s   0.7%  context.WithDeadline (inline)
+         0     0% 81.88%      0.02s   0.7%  context.WithDeadlineCause
+         0     0% 81.88%      0.02s   0.7%  context.WithDeadlineCause.func3
+         0     0% 81.88%      0.03s  1.05%  context.WithTimeout
+         0     0% 81.88%      0.02s   0.7%  context.removeChild
+         0     0% 81.88%      0.03s  1.05%  context.withCancel (inline)
+         0     0% 81.88%      0.14s  4.88%  encoding/json.(*Decoder).Decode
+         0     0% 81.88%      0.06s  2.09%  encoding/json.(*Decoder).readValue
+         0     0% 81.88%      0.05s  1.74%  encoding/json.(*Encoder).Encode
+         0     0% 81.88%      0.05s  1.74%  encoding/json.(*decodeState).literalStore
+         0     0% 81.88%      0.08s  2.79%  encoding/json.(*decodeState).unmarshal
+         0     0% 81.88%      0.08s  2.79%  encoding/json.(*decodeState).value
+         0     0% 81.88%      0.13s  4.53%  encoding/json.(*encodeState).marshal
+         0     0% 81.88%      0.10s  3.48%  encoding/json.Marshal
+         0     0% 81.88%      0.04s  1.39%  encoding/json.indirect
+         0     0% 81.88%      0.10s  3.48%  encoding/json.structEncoder.encode
+         0     0% 81.88%      0.02s   0.7%  encoding/json.uintEncoder
+         0     0% 81.88%      0.04s  1.39%  github.com/prometheus/client_golang/prometheus.(*CounterVec).GetMetricWithLabelValues
+         0     0% 81.88%      0.04s  1.39%  github.com/prometheus/client_golang/prometheus.(*CounterVec).WithLabelValues
+         0     0% 81.88%      0.04s  1.39%  github.com/prometheus/client_golang/prometheus.(*MetricVec).GetMetricWithLabelValues
+         0     0% 81.88%      0.02s   0.7%  github.com/prometheus/client_golang/prometheus/promhttp.HandlerForTransactional.func1
+         0     0% 81.88%      0.02s   0.7%  github.com/prometheus/common/expfmt.MetricFamilyToText
+         0     0% 81.88%      0.02s   0.7%  github.com/prometheus/common/expfmt.MetricFamilyToText.func1
+         0     0% 81.88%      0.02s   0.7%  github.com/prometheus/common/expfmt.NewEncoder.func7
+         0     0% 81.88%      0.02s   0.7%  github.com/prometheus/common/expfmt.encoderCloser.Encode
+         0     0% 81.88%      0.79s 27.53%  github.com/redis/go-redis/v9.(*Pipeline).Exec
+         0     0% 81.88%      0.21s  7.32%  github.com/redis/go-redis/v9.(*StatusCmd).readReply (inline)
+         0     0% 81.88%      0.06s  2.09%  github.com/redis/go-redis/v9.(*baseClient)._getConn
+         0     0% 81.88%      0.71s 24.74%  github.com/redis/go-redis/v9.(*baseClient).generalProcessPipeline.func1
+         0     0% 81.88%      0.06s  2.09%  github.com/redis/go-redis/v9.(*baseClient).getConn
+         0     0% 81.88%      0.79s 27.53%  github.com/redis/go-redis/v9.(*baseClient).processTxPipeline
+         0     0% 81.88%      0.71s 24.74%  github.com/redis/go-redis/v9.(*baseClient).txPipelineProcessCmds
+         0     0% 81.88%      0.03s  1.05%  github.com/redis/go-redis/v9.(*baseClient).txPipelineProcessCmds.func1
+         0     0% 81.88%      0.23s  8.01%  github.com/redis/go-redis/v9.(*baseClient).txPipelineProcessCmds.func2
+         0     0% 81.88%      0.78s 27.18%  github.com/redis/go-redis/v9.(*baseClient).withConn
+         0     0% 81.88%      0.79s 27.53%  github.com/redis/go-redis/v9.(*hooksMixin).processTxPipelineHook
+         0     0% 81.88%      0.02s   0.7%  github.com/redis/go-redis/v9.cmdable.LPush
+         0     0% 81.88%      0.02s   0.7%  github.com/redis/go-redis/v9.pipelineReadCmds
+         0     0% 81.88%      0.21s  7.32%  github.com/redis/go-redis/v9.txPipelineReadQueued
+         0     0% 81.88%      0.03s  1.05%  github.com/redis/go-redis/v9.writeCmd
+         0     0% 81.88%      0.03s  1.05%  github.com/redis/go-redis/v9.writeCmds (inline)
+         0     0% 81.88%      0.24s  8.36%  github.com/redis/go-redis/v9/internal/pool.(*Conn).WithReader
+         0     0% 81.88%      0.48s 16.72%  github.com/redis/go-redis/v9/internal/pool.(*Conn).WithWriter
+         0     0% 81.88%      0.06s  2.09%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).Get
+         0     0% 81.88%      0.06s  2.09%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).isHealthyConn
+         0     0% 81.88%      0.05s  1.74%  github.com/redis/go-redis/v9/internal/pool.connCheck
+         0     0% 81.88%      0.04s  1.39%  github.com/redis/go-redis/v9/internal/pool.connCheck.func1
+         0     0% 81.88%      0.20s  6.97%  github.com/redis/go-redis/v9/internal/proto.(*Reader).ReadLine
+         0     0% 81.88%      0.20s  6.97%  github.com/redis/go-redis/v9/internal/proto.(*Reader).readLine
+         0     0% 81.88%      0.03s  1.05%  github.com/redis/go-redis/v9/internal/proto.(*Writer).WriteArg
+         0     0% 81.88%      0.03s  1.05%  github.com/redis/go-redis/v9/internal/proto.(*Writer).WriteArgs
+         0     0% 81.88%      0.03s  1.05%  github.com/redis/go-redis/v9/internal/proto.(*Writer).bytes
+         0     0% 81.88%      0.03s  1.05%  github.com/redis/go-redis/v9/internal/proto.(*Writer).string (inline)
+         0     0% 81.88%      0.05s  1.74%  internal/poll.(*FD).RawRead
+         0     0% 81.88%      0.49s 17.07%  internal/poll.(*FD).Read
+         0     0% 81.88%      0.08s  2.79%  internal/poll.(*FD).SetReadDeadline (inline)
+         0     0% 81.88%      0.79s 27.53%  internal/poll.(*FD).Write
+         0     0% 81.88%      0.02s   0.7%  internal/poll.(*FD).readLock (inline)
+         0     0% 81.88%      0.02s   0.7%  internal/poll.(*pollDesc).wait
+         0     0% 81.88%      0.02s   0.7%  internal/poll.(*pollDesc).waitRead (inline)
+         0     0% 81.88%      1.24s 43.21%  internal/poll.ignoringEINTRIO (inline)
+         0     0% 81.88%      0.03s  1.05%  internal/poll.runtime_pollSetDeadline
+         0     0% 81.88%      0.02s   0.7%  internal/poll.runtime_pollWait
+         0     0% 81.88%      0.09s  3.14%  internal/poll.setDeadlineImpl
+         0     0% 81.88%      0.03s  1.05%  main.(*Analyzer).Push
+         0     0% 81.88%      1.03s 35.89%  main.(*Service).Worker
+         0     0% 81.88%      0.27s  9.41%  main.(*Service).ingest
+         0     0% 81.88%         1s 34.84%  main.(*Service).processBatch
+         0     0% 81.88%      0.79s 27.53%  main.(*Service).processBatch.(*Client).TxPipeline.func1
+         0     0% 81.88%      0.02s   0.7%  main.env (inline)
+         0     0% 81.88%      1.03s 35.89%  main.main.func1
+         0     0% 81.88%      0.07s  2.44%  main.writeJSON
+         0     0% 81.88%      0.08s  2.79%  net.(*conn).SetReadDeadline
+         0     0% 81.88%      0.79s 27.53%  net.(*conn).Write
+         0     0% 81.88%      0.49s 17.07%  net.(*netFD).Read
+         0     0% 81.88%      0.08s  2.79%  net.(*netFD).SetReadDeadline (inline)
+         0     0% 81.88%      0.79s 27.53%  net.(*netFD).Write
+         0     0% 81.88%      0.05s  1.74%  net.(*rawConn).Read
+         0     0% 81.88%      0.36s 12.54%  net/http.(*ServeMux).ServeHTTP
+         0     0% 81.88%      0.02s   0.7%  net/http.(*body).readLocked
+         0     0% 81.88%      0.08s  2.79%  net/http.(*chunkWriter).Write
+         0     0% 81.88%      0.07s  2.44%  net/http.(*chunkWriter).writeHeader
+         0     0% 81.88%      0.02s   0.7%  net/http.(*chunkWriter).writeHeader.func1
+         0     0% 81.88%      0.26s  9.06%  net/http.(*connReader).Read
+         0     0% 81.88%      0.03s  1.05%  net/http.(*maxBytesReader).Read
+         0     0% 81.88%      0.02s   0.7%  net/http.(*response).WriteHeader
+         0     0% 81.88%      0.47s 16.38%  net/http.(*response).finishRequest
+         0     0% 81.88%      0.35s 12.20%  net/http.HandlerFunc.ServeHTTP
+         0     0% 81.88%      0.02s   0.7%  net/http.Header.Clone (inline)
+         0     0% 81.88%      0.02s   0.7%  net/http.Header.Del (inline)
+         0     0% 81.88%      0.02s   0.7%  net/http.newBufioWriterSize
+         0     0% 81.88%      0.14s  4.88%  net/http.readRequest
+         0     0% 81.88%      0.36s 12.54%  net/http.serverHandler.ServeHTTP
+         0     0% 81.88%      0.02s   0.7%  net/http.writeStatusLine
+         0     0% 81.88%      0.07s  2.44%  net/textproto.(*Reader).ReadMIMEHeader (inline)
+         0     0% 81.88%      0.02s   0.7%  net/textproto.MIMEHeader.Del (inline)
+         0     0% 81.88%      0.02s   0.7%  os.Getenv
+         0     0% 81.88%      0.02s   0.7%  reflect.Value.Addr
+         0     0% 81.88%      0.02s   0.7%  reflect.ptrTo (inline)
+         0     0% 81.88%      0.05s  1.74%  runtime.(*mcache).nextFree
+         0     0% 81.88%      0.02s   0.7%  runtime.(*mcentral).cacheSpan
+         0     0% 81.88%      0.02s   0.7%  runtime.(*mcentral).grow
+         0     0% 81.88%      0.02s   0.7%  runtime.(*mspan).initHeapBits
+         0     0% 81.88%      0.04s  1.39%  runtime.(*profBuf).read
+         0     0% 81.88%      0.02s   0.7%  runtime.chansend
+         0     0% 81.88%      0.02s   0.7%  runtime.checkTimers
+         0     0% 81.88%      0.03s  1.05%  runtime.deductAssistCredit
+         0     0% 81.88%      0.28s  9.76%  runtime.entersyscall
+         0     0% 81.88%      0.28s  9.76%  runtime.entersyscall_sysmon
+         0     0% 81.88%      0.04s  1.39%  runtime.entersyscallblock
+         0     0% 81.88%      0.04s  1.39%  runtime.entersyscallblock_handoff
+         0     0% 81.88%      0.02s   0.7%  runtime.exitsyscall0
+         0     0% 81.88%      0.22s  7.67%  runtime.findRunnable
+         0     0% 81.88%      0.33s 11.50%  runtime.futexwakeup
+         0     0% 81.88%      0.03s  1.05%  runtime.gcAssistAlloc
+         0     0% 81.88%      0.03s  1.05%  runtime.gcAssistAlloc.func1
+         0     0% 81.88%      0.03s  1.05%  runtime.gcAssistAlloc1
+         0     0% 81.88%      0.03s  1.05%  runtime.gcDrainN
+         0     0% 81.88%      0.04s  1.39%  runtime.handoffp
+         0     0% 81.88%      0.02s   0.7%  runtime.heapSetType
+         0     0% 81.88%      0.03s  1.05%  runtime.makemap_small
+         0     0% 81.88%      0.02s   0.7%  runtime.markroot
+         0     0% 81.88%      0.24s  8.36%  runtime.mcall
+         0     0% 81.88%      0.02s   0.7%  runtime.modtimer
+         0     0% 81.88%      0.02s   0.7%  runtime.netpollblock
+         0     0% 81.88%      0.17s  5.92%  runtime.newobject (partial-inline)
+         0     0% 81.88%      0.04s  1.39%  runtime.notetsleepg
+         0     0% 81.88%      0.28s  9.76%  runtime.notewakeup
+         0     0% 81.88%      0.28s  9.76%  runtime.reentersyscall
+         0     0% 81.88%      0.23s  8.01%  runtime.schedule
+         0     0% 81.88%      0.04s  1.39%  runtime.startm
+         0     0% 81.88%      0.39s 13.59%  runtime.systemstack
+         0     0% 81.88%      0.06s  2.09%  runtime.unlock (inline)
+         0     0% 81.88%      0.06s  2.09%  runtime.unlock2
+         0     0% 81.88%      0.06s  2.09%  runtime.unlockWithRank (inline)
+         0     0% 81.88%      0.04s  1.39%  runtime/pprof.profileWriter
+         0     0% 81.88%      0.04s  1.39%  runtime/pprof.readProfile
+         0     0% 81.88%      0.02s   0.7%  strconv.AppendInt
+         0     0% 81.88%      0.02s   0.7%  strconv.AppendUint
+         0     0% 81.88%      0.02s   0.7%  strconv.ParseFloat
+         0     0% 81.88%      0.02s   0.7%  sync.(*Cond).Wait
+         0     0% 81.88%      0.04s  1.39%  sync.(*Pool).Get
+         0     0% 81.88%      0.02s   0.7%  sync.(*poolChain).popHead
+         0     0% 81.88%      0.02s   0.7%  sync.runtime_notifyListWait
+         0     0% 81.88%      0.02s   0.7%  syscall.Getenv
+         0     0% 81.88%      0.98s 34.15%  syscall.RawSyscall6
+         0     0% 81.88%      0.49s 17.07%  syscall.Read (inline)
+         0     0% 81.88%      0.79s 27.53%  syscall.Write (inline)
+         0     0% 81.88%      0.79s 27.53%  syscall.write
+         0     0% 81.88%      0.05s  1.74%  time.Until

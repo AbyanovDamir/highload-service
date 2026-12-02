@@ -1,0 +1,13 @@
+NAME                                                         READY   STATUS    RESTARTS      AGE
+pod/alertmanager-monitoring-kube-prometheus-alertmanager-0   2/2     Running   0             3m33s
+pod/go-service-5d87c5f8c9-5zkpz                              1/1     Running   0             12m
+pod/go-service-5d87c5f8c9-dbrdj                              1/1     Running   0             12m
+pod/monitoring-grafana-7bcf574d9b-kxbx5                      3/3     Running   1 (72s ago)   4m35s
+pod/monitoring-kube-prometheus-operator-b9f8588d5-5m2nw      1/1     Running   0             4m35s
+pod/monitoring-kube-state-metrics-695ffc9b5b-th7s4           1/1     Running   0             4m35s
+pod/monitoring-prometheus-node-exporter-rshlt                1/1     Running   0             4m35s
+pod/prometheus-monitoring-kube-prometheus-prometheus-0       2/2     Running   0             3m27s
+pod/redis-master-0                                           1/1     Running   0             12m
+
+NAME                                             REFERENCE               TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/go-service   Deployment/go-service   cpu: 29%/70%   2         5         2          12m

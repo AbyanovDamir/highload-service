@@ -1,0 +1,28 @@
+File: kubelet
+Type: cpu
+Time: Nov 30, 2026 at 1:24pm (MSK)
+Duration: 15.01s, Total samples = 2.35s (15.66%)
+Showing nodes accounting for 1.50s, 63.83% of 2.35s total
+Dropped 310 nodes (cum <= 0.01s)
+Showing top 20 nodes out of 392
+      flat  flat%   sum%        cum   cum%
+     0.56s 23.83% 23.83%      0.56s 23.83%  internal/runtime/syscall.Syscall6
+     0.34s 14.47% 38.30%      0.34s 14.47%  runtime.futex
+     0.07s  2.98% 41.28%      0.07s  2.98%  runtime.asyncPreempt
+     0.06s  2.55% 43.83%      0.08s  3.40%  runtime.mapaccess2_faststr
+     0.06s  2.55% 46.38%      0.06s  2.55%  runtime.nextFreeFast (inline)
+     0.06s  2.55% 48.94%      0.06s  2.55%  runtime.usleep
+     0.05s  2.13% 51.06%      0.24s 10.21%  runtime.mallocgc
+     0.04s  1.70% 52.77%      0.04s  1.70%  runtime.write1
+     0.03s  1.28% 54.04%      0.10s  4.26%  compress/flate.(*compressor).deflate
+     0.03s  1.28% 55.32%      0.03s  1.28%  runtime.tgkill
+     0.02s  0.85% 56.17%      0.02s  0.85%  aeshashbody
+     0.02s  0.85% 57.02%      0.05s  2.13%  compress/flate.(*compressor).findMatch
+     0.02s  0.85% 57.87%      0.02s  0.85%  crypto/internal/mlkem768.fieldReduceOnce
+     0.02s  0.85% 58.72%      0.17s  7.23%  github.com/prometheus/common/expfmt.MetricFamilyToText
+     0.02s  0.85% 59.57%      0.10s  4.26%  github.com/prometheus/common/expfmt.writeNameAndLabelPairs
+     0.02s  0.85% 60.43%      0.06s  2.55%  k8s.io/kubernetes/pkg/kubelet/volumemanager/cache.(*actualStateOfWorld).GetAllMountedVolumes
+     0.02s  0.85% 61.28%      0.02s  0.85%  runtime.(*bucket).mp
+     0.02s  0.85% 62.13%      0.02s  0.85%  runtime.(*stkframe).getStackMap
+     0.02s  0.85% 62.98%      0.02s  0.85%  runtime.memclrNoHeapPointers
+     0.02s  0.85% 63.83%      0.02s  0.85%  runtime.memmove

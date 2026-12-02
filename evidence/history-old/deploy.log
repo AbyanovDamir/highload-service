@@ -1,0 +1,194 @@
+2026-11-30T12:22:48+03:00
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon   24.6MB
+Step 1/5 : FROM scratch
+ ---> 
+Step 2/5 : COPY service-linux /service
+ ---> de99e4e39d49
+Step 3/5 : USER 65532:65532
+ ---> Running in 15e116ac5441
+ ---> Removed intermediate container 15e116ac5441
+ ---> 5f701a578730
+Step 4/5 : EXPOSE 8080 6060
+ ---> Running in 49174025bebc
+ ---> Removed intermediate container 49174025bebc
+ ---> 98859f6b8d2c
+Step 5/5 : ENTRYPOINT ["/service"]
+ ---> Running in ea5bcb441b7c
+ ---> Removed intermediate container ea5bcb441b7c
+ ---> d6636e4aab2a
+Successfully built d6636e4aab2a
+Successfully tagged go-service:1.0
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon   24.6MB
+Step 1/4 : FROM scratch
+ ---> 
+Step 2/4 : COPY load-linux /load
+ ---> 8aa433a98068
+Step 3/4 : USER 65532:65532
+ ---> Running in 21a3ab733e69
+ ---> Removed intermediate container 21a3ab733e69
+ ---> 455df59b83e6
+Step 4/4 : ENTRYPOINT ["/load"]
+ ---> Running in 6600fe40ccc3
+ ---> Removed intermediate container 6600fe40ccc3
+ ---> d9b5d5748880
+Successfully built d9b5d5748880
+Successfully tagged highload-load:1.0
+3386382
+! Executing "docker container inspect highload --format={{.State.Status}}" took an unusually long time: 2.271784107s
+* Restarting the docker service may improve performance.
+Error caching kubectl: failed to acquire lock "/root/.minikube/cache/linux/amd64/v1.32.2/kubectl.lock": {Name:mk621a1c19bdfdf97453206a4299ab9a225a63d6 Clock:{} Delay:500ms Timeout:5m0s Cancel:<nil>}: unable to open /tmp/juju-mk621a1c19bdfdf97453206a4299ab9a225a63d6: permission denied
+2026-11-30T12:33:21+03:00
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon   24.6MB
+Step 1/5 : FROM scratch
+ ---> 
+Step 2/5 : COPY service-linux /service
+ ---> Using cache
+ ---> de99e4e39d49
+Step 3/5 : USER 65532:65532
+ ---> Using cache
+ ---> 5f701a578730
+Step 4/5 : EXPOSE 8080 6060
+ ---> Using cache
+ ---> 98859f6b8d2c
+Step 5/5 : ENTRYPOINT ["/service"]
+ ---> Using cache
+ ---> d6636e4aab2a
+Successfully built d6636e4aab2a
+Successfully tagged go-service:1.0
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon   24.6MB
+Step 1/4 : FROM scratch
+ ---> 
+Step 2/4 : COPY load-linux /load
+ ---> Using cache
+ ---> 8aa433a98068
+Step 3/4 : USER 65532:65532
+ ---> Using cache
+ ---> 455df59b83e6
+Step 4/4 : ENTRYPOINT ["/load"]
+ ---> Using cache
+ ---> d9b5d5748880
+Successfully built d9b5d5748880
+Successfully tagged highload-load:1.0
+3386382
+namespace/highload created
+configmap/go-service created
+deployment.apps/go-service created
+service/go-service created
+horizontalpodautoscaler.autoscaling/go-service created
+Error from server (InternalError): error when creating "k8s/app.yaml": Internal error occurred: failed calling webhook "validate.nginx.ingress.kubernetes.io": failed to call webhook: Post "https://ingress-nginx-controller-admission.ingress-nginx.svc:443/networking/v1/ingresses?timeout=10s": dial tcp 10.101.204.179:443: connect: connection refused
+2026-11-30T12:35:08+03:00
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon   24.6MB
+Step 1/5 : FROM scratch
+ ---> 
+Step 2/5 : COPY service-linux /service
+ ---> Using cache
+ ---> de99e4e39d49
+Step 3/5 : USER 65532:65532
+ ---> Using cache
+ ---> 5f701a578730
+Step 4/5 : EXPOSE 8080 6060
+ ---> Using cache
+ ---> 98859f6b8d2c
+Step 5/5 : ENTRYPOINT ["/service"]
+ ---> Using cache
+ ---> d6636e4aab2a
+Successfully built d6636e4aab2a
+Successfully tagged go-service:1.0
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon   24.6MB
+Step 1/4 : FROM scratch
+ ---> 
+Step 2/4 : COPY load-linux /load
+ ---> Using cache
+ ---> 8aa433a98068
+Step 3/4 : USER 65532:65532
+ ---> Using cache
+ ---> 455df59b83e6
+Step 4/4 : ENTRYPOINT ["/load"]
+ ---> Using cache
+ ---> d9b5d5748880
+Successfully built d9b5d5748880
+Successfully tagged highload-load:1.0
+3386382
+namespace/highload configured
+"bitnami" has been added to your repositories
+"prometheus-community" has been added to your repositories
+Hang tight while we grab the latest from your chart repositories...
+...Successfully got an update from the "prometheus-community" chart repository
+...Successfully got an update from the "bitnami" chart repository
+Update Complete. ⎈Happy Helming!⎈
+Release "redis" does not exist. Installing it now.
+Error: failed to do request: Head "https://registry-1.docker.io/v2/bitnamicharts/redis/manifests/20.11.3": net/http: TLS handshake timeout
+2026-11-30T12:43:42+03:00
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon   24.6MB
+Step 1/5 : FROM scratch
+ ---> 
+Step 2/5 : COPY service-linux /service
+ ---> Using cache
+ ---> de99e4e39d49
+Step 3/5 : USER 65532:65532
+ ---> Using cache
+ ---> 5f701a578730
+Step 4/5 : EXPOSE 8080 6060
+ ---> Using cache
+ ---> 98859f6b8d2c
+Step 5/5 : ENTRYPOINT ["/service"]
+ ---> Using cache
+ ---> d6636e4aab2a
+Successfully built d6636e4aab2a
+Successfully tagged go-service:1.0
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon   24.6MB
+Step 1/4 : FROM scratch
+ ---> 
+Step 2/4 : COPY load-linux /load
+ ---> Using cache
+ ---> 8aa433a98068
+Step 3/4 : USER 65532:65532
+ ---> Using cache
+ ---> 455df59b83e6
+Step 4/4 : ENTRYPOINT ["/load"]
+ ---> Using cache
+ ---> d9b5d5748880
+Successfully built d9b5d5748880
+Successfully tagged highload-load:1.0
+3386382
+namespace/highload configured
+"bitnami" already exists with the same configuration, skipping
+"prometheus-community" already exists with the same configuration, skipping
+Hang tight while we grab the latest from your chart repositories...
+...Successfully got an update from the "prometheus-community" chart repository
+...Successfully got an update from the "bitnami" chart repository
+Update Complete. ⎈Happy Helming!⎈
+Release "redis" does not exist. Installing it now.
+Error: failed to do request: Head "https://registry-1.docker.io/v2/bitnamicharts/redis/manifests/20.11.3": net/http: TLS handshake timeout

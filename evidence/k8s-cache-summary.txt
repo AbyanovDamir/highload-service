@@ -1,0 +1,5 @@
+Kubernetes Service: 1047.656 RPS, mean 58.445 ms, p95 212.081 ms.
+Locust 300 s: 562.510 RPS, mean 23.915 ms, p95 79.000 ms; 0 failures.
+Cache median means: off 11.0067 ms, on 3.3711 ms; reduction 69.37%.
+Cache median p50: off 4.9175 ms, on 2.3061 ms; reduction 53.10%.
+Cache median p95: off 29.5757 ms, on 7.0733 ms; reduction 76.08%.

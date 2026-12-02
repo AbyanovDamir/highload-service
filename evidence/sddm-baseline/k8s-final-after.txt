@@ -1,0 +1,16 @@
+NAME                                                         READY   STATUS    RESTARTS   AGE     IP            NODE               NOMINATED NODE   READINESS GATES
+pod/alertmanager-monitoring-kube-prometheus-alertmanager-0   2/2     Running   0          4h30m   10.244.0.18   damir-virtualbox   <none>           <none>
+pod/go-service-5d87c5f8c9-5zkpz                              1/1     Running   0          4h39m   10.244.0.11   damir-virtualbox   <none>           <none>
+pod/go-service-5d87c5f8c9-6k842                              1/1     Running   0          5m41s   10.244.0.32   damir-virtualbox   <none>           <none>
+pod/go-service-5d87c5f8c9-84j2g                              1/1     Running   0          5m42s   10.244.0.31   damir-virtualbox   <none>           <none>
+pod/go-service-5d87c5f8c9-cjr8d                              1/1     Running   0          5m27s   10.244.0.33   damir-virtualbox   <none>           <none>
+pod/go-service-5d87c5f8c9-fxxf8                              1/1     Running   0          4h10m   10.244.0.25   damir-virtualbox   <none>           <none>
+pod/monitoring-grafana-6b6f7f7846-92qxf                      3/3     Running   0          4h24m   10.244.0.23   damir-virtualbox   <none>           <none>
+pod/monitoring-kube-prometheus-operator-b9f8588d5-5m2nw      1/1     Running   0          4h31m   10.244.0.14   damir-virtualbox   <none>           <none>
+pod/monitoring-kube-state-metrics-695ffc9b5b-th7s4           1/1     Running   0          4h31m   10.244.0.16   damir-virtualbox   <none>           <none>
+pod/monitoring-prometheus-node-exporter-rshlt                1/1     Running   0          4h31m   10.0.3.15     damir-virtualbox   <none>           <none>
+pod/prometheus-monitoring-kube-prometheus-prometheus-0       2/2     Running   0          4h30m   10.244.0.19   damir-virtualbox   <none>           <none>
+pod/redis-master-0                                           1/1     Running   0          4h39m   10.244.0.10   damir-virtualbox   <none>           <none>
+
+NAME                                             REFERENCE               TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/go-service   Deployment/go-service   cpu: 204%/70%   2         5         5          4h39m

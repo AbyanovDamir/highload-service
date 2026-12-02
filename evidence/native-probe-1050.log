@@ -1,0 +1,21 @@
+{
+  "dropped": 0,
+  "duration_seconds": 30,
+  "elapsed_seconds": 30.000620615,
+  "errors": 0,
+  "host_header": "",
+  "mean_ms": 3.200197577269848,
+  "method": "POST",
+  "offered": 31500,
+  "p50_ms": 1.623383,
+  "p95_ms": 10.374155,
+  "p99_ms": 29.595637,
+  "status": {
+    "200": 31500
+  },
+  "success": 31500,
+  "success_ratio": 1,
+  "success_rps": 1049.9782789243475,
+  "target_rps": 1050,
+  "url": "http://127.0.0.1:18082/ingest"
+}

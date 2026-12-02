@@ -1,0 +1,21 @@
+{
+  "dropped": 11815,
+  "duration_seconds": 30,
+  "elapsed_seconds": 33.424690561,
+  "errors": 0,
+  "host_header": "service.local",
+  "mean_ms": 216.09051273502698,
+  "method": "POST",
+  "offered": 31500,
+  "p50_ms": 199.619717,
+  "p95_ms": 450.99863,
+  "p99_ms": 589.054874,
+  "status": {
+    "200": 19685
+  },
+  "success": 19685,
+  "success_ratio": 0.6249206349206349,
+  "success_rps": 588.9358934849348,
+  "target_rps": 1050,
+  "url": "http://127.0.0.1:30080/ingest"
+}

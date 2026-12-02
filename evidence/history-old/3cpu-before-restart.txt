@@ -1,0 +1,18 @@
+NAME                                                         READY   STATUS    RESTARTS      AGE     IP             NODE       NOMINATED NODE   READINESS GATES
+pod/alertmanager-monitoring-kube-prometheus-alertmanager-0   2/2     Running   0             5h16m   10.244.0.51    highload   <none>           <none>
+pod/final-load-1050                                          1/1     Running   0             5m5s    10.244.0.76    highload   <none>           <none>
+pod/go-service-74c59b6b86-9zk7s                              1/1     Running   0             7m37s   10.244.0.74    highload   <none>           <none>
+pod/go-service-74c59b6b86-hcvtv                              1/1     Running   0             7m30s   10.244.0.75    highload   <none>           <none>
+pod/go-service-74c59b6b86-jhb9p                              1/1     Running   0             3m46s   10.244.0.78    highload   <none>           <none>
+pod/go-service-74c59b6b86-sz5vp                              1/1     Running   0             3m46s   10.244.0.77    highload   <none>           <none>
+pod/go-service-74c59b6b86-ttw5n                              1/1     Running   0             3m46s   10.244.0.79    highload   <none>           <none>
+pod/monitoring-grafana-5f97645f85-747qn                      3/3     Running   0             5h18m   10.244.0.49    highload   <none>           <none>
+pod/monitoring-kube-prometheus-operator-b9f8588d5-z28np      1/1     Running   2 (20m ago)   5h18m   10.244.0.50    highload   <none>           <none>
+pod/monitoring-kube-state-metrics-695ffc9b5b-lf7j5           1/1     Running   2 (20m ago)   5h18m   10.244.0.48    highload   <none>           <none>
+pod/monitoring-prometheus-node-exporter-5j6fc                1/1     Running   1             5h25m   192.168.49.2   highload   <none>           <none>
+pod/prometheus-monitoring-kube-prometheus-prometheus-0       2/2     Running   0             4h55m   10.244.0.66    highload   <none>           <none>
+pod/redis-master-0                                           1/1     Running   0             5h32m   10.244.0.31    highload   <none>           <none>
+pod/warmup-async                                             0/1     Error     0             13m     10.244.0.72    highload   <none>           <none>
+
+NAME                                             REFERENCE               TARGETS         MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/go-service   Deployment/go-service   cpu: 240%/70%   2         5         5          5h52m

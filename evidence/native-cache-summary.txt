@@ -1,0 +1,3 @@
+Native VM cache benchmark: 3 paired trials, 50 GET/s, 20 seconds each.
+Median mean: off=4.313190ms on=2.061391ms reduction=52.21%
+Median p95: off=8.485126ms on=3.757639ms reduction=55.71%

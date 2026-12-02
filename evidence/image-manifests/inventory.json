@@ -1,0 +1,97 @@
+[
+  {
+    "cache_image": "grafana_grafana_11.5.2",
+    "manifest_sha256": "83b35757385daafca6dbc2134715f932386331dcde02296609ab6123433552f0",
+    "config_digest": "sha256:dfed5fef9fdb3de3da48318cf185701794b746437a1b0170b2d51b0cfda8dffc"
+  },
+  {
+    "cache_image": "prom_alertmanager_v0.28.1",
+    "manifest_sha256": "220da6995a919b9ee6e0d3da7ca5f09802f3088007af56be22160314d2485b54",
+    "config_digest": "sha256:91c01b3cec9b5b3071454a5bf13814e64127ed1601b9afd3b932559945fc9a5e"
+  },
+  {
+    "cache_image": "prom_node-exporter_v1.9.0",
+    "manifest_sha256": "7255209a304d0bb0695f258410054be62ec0c5e3913ddbe08586f14837b0a797",
+    "config_digest": "sha256:aaa0ee0c2359a6ef3c49728250e0bddf4952f6f542348b013ffde053b39b5dfe"
+  },
+  {
+    "cache_image": "quay.io_kiwigrid_k8s-sidecar_1.30.0",
+    "manifest_sha256": "cf57e3e2c6dd76ace6c0e07107d96cfffee92a5d6ed7bd5e750999d8394a0b82",
+    "config_digest": "sha256:2b559fb10a9f8188381cbae47c31b3ef16f4bc0fa5131f105f495d32fc4fad48"
+  },
+  {
+    "cache_image": "quay.io_prometheus-operator_prometheus-config-reloader_v0.80.1",
+    "manifest_sha256": "47d9312756f3c113f3c1c051f2c9e74b56a76ca1651ae53812b5c1d98936adb4",
+    "config_digest": "sha256:14baaf2cf78536736bf39a238008520b396d85e2355ad8b714049890b490d592"
+  },
+  {
+    "cache_image": "quay.io_prometheus-operator_prometheus-operator_v0.80.1",
+    "manifest_sha256": "729c4aa187cb8528ea944ec2a0246b973441f2ad8b269d81b99b694ccb19c2d8",
+    "config_digest": "sha256:bca8f0a50642e06725e4b2af2530666ce44e539e860b3357503dc7a4c73ba017"
+  },
+  {
+    "cache_image": "quay.io_prometheus_prometheus_v3.2.1",
+    "manifest_sha256": "5d34817348f69ddb956be509cafa4d4c2b5ecbbb5b786dd99d5a62e686b2ece4",
+    "config_digest": "sha256:503e04849f1c820b73ed19f348cb8da0c9728f38b6a4f68eb68d8c3eb0e1869f"
+  },
+  {
+    "cache_image": "rancher_mirrored-kube-state-metrics-kube-state-metrics_v2.15.0",
+    "manifest_sha256": "d9760cb88c96b59bfab6a3586064b204b5234b6ad07bec2667ca37f797a519ff",
+    "config_digest": "sha256:8650a5270cac27775505014f40150e948b78ed474379ebcf3ab3a1da9402e71d"
+  },
+  {
+    "cache_image": "redis_7.4.2-alpine",
+    "manifest_sha256": "519f0189dfdee3bc0bad61fb265fe73d864b5c64020e6579ad48a45c49965635",
+    "config_digest": "sha256:8f5c54441eb93183170be8c9fc2d8e8275171a6866ca1b4ae682a2ced6a98889"
+  },
+  {
+    "cache_image": "registry.k8s.io_coredns_coredns_v1.11.3",
+    "manifest_sha256": "f0b8c589314ed010a0c326e987a52b50801f0145ac9b75423af1b5c66dbd6d50",
+    "config_digest": "sha256:c69fa2e9cbf5f42dc48af631e956d3f95724c13f91596bc567591790e5e36db6"
+  },
+  {
+    "cache_image": "registry.k8s.io_etcd_3.5.16-0",
+    "manifest_sha256": "1d988b04a9476119cdbc2025ba58f6eec19554caf36edb43c357ff412d07e990",
+    "config_digest": "sha256:a9e7e6b294baf1695fccb862d956c5d3ad8510e1e4ca1535f35dc09f247abbfc"
+  },
+  {
+    "cache_image": "registry.k8s.io_ingress-nginx_controller_v1.11.3",
+    "manifest_sha256": "62b61c42ec8dd877b85c0aa24c4744ce44d274bc16cc5d2364edfe67964ba55b",
+    "config_digest": "sha256:ee44bc2368033ba6147d84fb376356de1e40e4778c20dd8b4817bd1636121ddf"
+  },
+  {
+    "cache_image": "registry.k8s.io_ingress-nginx_kube-webhook-certgen_v1.4.4",
+    "manifest_sha256": "e0e3097fc8acc9c44ded8fb031a3cac80571ec1910df47016708ff5933642437",
+    "config_digest": "sha256:a62eeff05ba5194cac31b3f6180655290afa3ed3f2573bcd2aaff319416951eb"
+  },
+  {
+    "cache_image": "registry.k8s.io_kube-apiserver_v1.32.0",
+    "manifest_sha256": "fe1eb8fc870b01f4b1f470d2b179a1d1a86d6e2fa174bd10c01bf45bc5b03200",
+    "config_digest": "sha256:c2e17b8d0f4a39ed32f1c1fd4eb408627c94111ae9a46c2034758e4ced4f79c4"
+  },
+  {
+    "cache_image": "registry.k8s.io_kube-controller-manager_v1.32.0",
+    "manifest_sha256": "0feb9730f9de32b0b1c5cc0eb756c1f4abf2246f1ac8d3fe75285bfee282d0ac",
+    "config_digest": "sha256:8cab3d2a8bd0fe4127810f35afe0ffd42bfe75b2a4712a84da5595d4bde617d3"
+  },
+  {
+    "cache_image": "registry.k8s.io_kube-proxy_v1.32.0",
+    "manifest_sha256": "8db2ca0e784c2188157f005aac67afbbb70d3d68747eea23765bef83917a5a31",
+    "config_digest": "sha256:040f9f8aac8cd21d78f05ebfa9621ffb84e3257300c3cb1f72b539a3c3a2cd08"
+  },
+  {
+    "cache_image": "registry.k8s.io_kube-scheduler_v1.32.0",
+    "manifest_sha256": "1ce9d9222572dc72760ba18589a048b3cf32163dac0708522f3b991974fafdec",
+    "config_digest": "sha256:a389e107f4ff1130c69849f0af08cbce9a1dfe3b7c39874012587d233807cfc5"
+  },
+  {
+    "cache_image": "registry.k8s.io_metrics-server_metrics-server_v0.7.2",
+    "manifest_sha256": "78e46b57096ec75e302fbc853e36359555df5c827bb009ecfe66f97474cc2a5a",
+    "config_digest": "sha256:48d9cfaaf3904a3821b1e71e50d7cbcf52fb19d5286c59e0f86b1389d189b19c"
+  },
+  {
+    "cache_image": "registry.k8s.io_pause_3.10",
+    "manifest_sha256": "7c38f24774e3cbd906d2d33c38354ccf787635581c122965132c9bd309754d4a",
+    "config_digest": "sha256:873ed75102791e5b0b8a7fcd41606c92fcec98d56d05ead4ac5131650004c136"
+  }
+]

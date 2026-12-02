@@ -1,0 +1,1 @@
+(<class 'load.locustfile.MetricsUser'>, <class 'locust.contrib.fasthttp.FastHttpUser'>, <class 'locust.user.users.User'>, <class 'object'>)

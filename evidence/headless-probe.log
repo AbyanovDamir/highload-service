@@ -1,0 +1,19 @@
+[2026-12-02 15:37:27,278] damir-virtualbox/INFO/locust.main: Run time limit set to 30 seconds
+[2026-12-02 15:37:27,279] damir-virtualbox/INFO/locust.main: Starting Locust 
+[2026-12-02 15:37:27,288] damir-virtualbox/INFO/locust.runners: Ramping to 60 users at a rate of 60.00 per second
+[2026-12-02 15:37:27,303] damir-virtualbox/INFO/locust.runners: All users spawned: {"MetricsUser": 60} (60 total users)
+[2026-12-02 15:37:56,691] damir-virtualbox/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-02 15:37:56,877] damir-virtualbox/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /ingest                                                                        16599     0(0.00%) |     31       0     513     18 |  561.15        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     16599     0(0.00%) |     31       0     513     18 |  561.15        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /ingest                                                                                18     29     39     47     71    100    170    200    380    510    510  16599
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             18     29     39     47     71    100    170    200    380    510    510  16599
+

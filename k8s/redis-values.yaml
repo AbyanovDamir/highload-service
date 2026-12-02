@@ -1,0 +1,35 @@
+architecture: standalone
+global:
+  security:
+    allowInsecureImages: true
+image:
+  registry: docker.io
+  repository: library/redis
+  tag: 7.4.2-alpine
+auth:
+  enabled: false
+master:
+  command: [redis-server]
+  args: ["--appendonly", "no", "--save", "", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
+  customReadinessProbe:
+    tcpSocket: {port: 6379}
+    initialDelaySeconds: 3
+    periodSeconds: 5
+    timeoutSeconds: 3
+    failureThreshold: 6
+  customLivenessProbe:
+    tcpSocket: {port: 6379}
+    initialDelaySeconds: 20
+    periodSeconds: 10
+    timeoutSeconds: 3
+    failureThreshold: 6
+  persistence:
+    enabled: false
+  resources:
+    requests: {cpu: 100m, memory: 128Mi}
+    limits: {cpu: 500m, memory: 256Mi}
+commonConfiguration: |-
+  appendonly no
+  save ""
+  maxmemory 128mb
+  maxmemory-policy allkeys-lru

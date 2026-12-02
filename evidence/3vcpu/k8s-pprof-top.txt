@@ -1,0 +1,141 @@
+File: service-linux
+Type: cpu
+Time: Dec 2, 2026 at 2:56pm (MSK)
+Duration: 20.19s, Total samples = 6.01s (29.76%)
+Showing nodes accounting for 4.54s, 75.54% of 6.01s total
+Dropped 303 nodes (cum <= 0.03s)
+      flat  flat%   sum%        cum   cum%
+     2.57s 42.76% 42.76%      2.57s 42.76%  runtime/internal/syscall.Syscall6
+     0.70s 11.65% 54.41%      0.70s 11.65%  runtime.futex
+     0.13s  2.16% 56.57%      0.13s  2.16%  runtime.nextFreeFast (inline)
+     0.10s  1.66% 58.24%      0.10s  1.66%  runtime.memclrNoHeapPointers
+     0.08s  1.33% 59.57%      0.43s  7.15%  runtime.mallocgc
+     0.06s     1% 60.57%      0.20s  3.33%  encoding/json.(*decodeState).object
+     0.05s  0.83% 61.40%      0.05s  0.83%  main.stats
+     0.05s  0.83% 62.23%      0.07s  1.16%  runtime.mapaccess1_faststr
+     0.05s  0.83% 63.06%      0.05s  0.83%  runtime.memmove
+     0.04s  0.67% 63.73%      0.04s  0.67%  net/http.(*body).Close
+     0.04s  0.67% 64.39%      0.04s  0.67%  runtime.nanotime (partial-inline)
+     0.04s  0.67% 65.06%      0.05s  0.83%  runtime.selectgo
+     0.03s   0.5% 65.56%      0.07s  1.16%  internal/poll.runtime_pollSetDeadline
+     0.03s   0.5% 66.06%      4.79s 79.70%  net/http.(*conn).serve
+     0.03s   0.5% 66.56%      0.31s  5.16%  runtime.findRunnable
+     0.03s   0.5% 67.05%      0.30s  4.99%  runtime.newobject (partial-inline)
+     0.02s  0.33% 67.39%      0.11s  1.83%  encoding/json.(*Decoder).readValue
+     0.02s  0.33% 67.72%      0.06s     1%  encoding/json.(*decodeState).literalStore
+     0.02s  0.33% 68.05%      0.06s     1%  io.discard.ReadFrom
+     0.02s  0.33% 68.39%      0.09s  1.50%  main.(*Analyzer).Push
+     0.02s  0.33% 68.72%      0.77s 12.81%  main.(*Service).Handler.(*Service).observe.func3
+     0.02s  0.33% 69.05%      0.66s 10.98%  main.(*Service).ingest
+     0.02s  0.33% 69.38%      0.35s  5.82%  main.(*Service).processBatch
+     0.02s  0.33% 69.72%      0.18s  3.00%  net/textproto.readMIMEHeader
+     0.02s  0.33% 70.05%      0.04s  0.67%  runtime.(*sweepLocked).sweep
+     0.02s  0.33% 70.38%      0.36s  5.99%  runtime.mcall
+     0.02s  0.33% 70.72%      0.04s  0.67%  runtime.scanobject
+     0.01s  0.17% 70.88%      0.96s 15.97%  bufio.(*Reader).Peek
+     0.01s  0.17% 71.05%      0.10s  1.66%  context.WithDeadlineCause
+     0.01s  0.17% 71.21%      0.33s  5.49%  encoding/json.(*Decoder).Decode
+     0.01s  0.17% 71.38%      0.13s  2.16%  encoding/json.Marshal
+     0.01s  0.17% 71.55%      0.10s  1.66%  internal/poll.setDeadlineImpl
+     0.01s  0.17% 71.71%      0.05s  0.83%  io.LimitReader (inline)
+     0.01s  0.17% 71.88%      0.07s  1.16%  io.copyBuffer
+     0.01s  0.17% 72.05%      0.11s  1.83%  net.(*conn).SetReadDeadline
+     0.01s  0.17% 72.21%      2.16s 35.94%  net.(*conn).Write
+     0.01s  0.17% 72.38%      1.02s 16.97%  net.(*netFD).Read
+     0.01s  0.17% 72.55%      0.81s 13.48%  net/http.(*ServeMux).ServeHTTP
+     0.01s  0.17% 72.71%      0.07s  1.16%  net/http.(*body).Read
+     0.01s  0.17% 72.88%      0.63s 10.48%  net/http.(*conn).readRequest
+     0.01s  0.17% 73.04%      0.06s     1%  net/http.Header.writeSubset
+     0.01s  0.17% 73.21%      0.82s 13.64%  net/http.serverHandler.ServeHTTP
+     0.01s  0.17% 73.38%      0.04s  0.67%  net/textproto.(*Reader).readLineSlice
+     0.01s  0.17% 73.54%      0.06s     1%  net/textproto.canonicalMIMEHeaderKey
+     0.01s  0.17% 73.71%      0.05s  0.83%  net/url.parse
+     0.01s  0.17% 73.88%      0.07s  1.16%  runtime.(*mcache).nextFree
+     0.01s  0.17% 74.04%      0.06s     1%  runtime.(*mcache).refill
+     0.01s  0.17% 74.21%      0.04s  0.67%  runtime.makechan
+     0.01s  0.17% 74.38%      0.11s  1.83%  runtime.makeslice
+     0.01s  0.17% 74.54%      0.32s  5.32%  runtime.schedule
+     0.01s  0.17% 74.71%      0.06s     1%  runtime.sweepone
+     0.01s  0.17% 74.88%      0.87s 14.48%  runtime.systemstack
+     0.01s  0.17% 75.04%      0.05s  0.83%  runtime.unlock2
+     0.01s  0.17% 75.21%      0.07s  1.16%  strconv.genericFtoa
+     0.01s  0.17% 75.37%      2.41s 40.10%  syscall.RawSyscall6
+     0.01s  0.17% 75.54%      3.13s 52.08%  syscall.Syscall
+         0     0% 75.54%      0.97s 16.14%  bufio.(*Reader).fill
+         0     0% 75.54%      2.39s 39.77%  bufio.(*Writer).Flush
+         0     0% 75.54%      0.06s     1%  context.(*cancelCtx).propagateCancel
+         0     0% 75.54%      0.07s  1.16%  context.WithCancel
+         0     0% 75.54%      0.10s  1.66%  context.WithDeadline (inline)
+         0     0% 75.54%      0.10s  1.66%  context.WithTimeout
+         0     0% 75.54%      0.09s  1.50%  encoding/json.(*Decoder).refill
+         0     0% 75.54%      0.06s     1%  encoding/json.(*Encoder).Encode
+         0     0% 75.54%      0.21s  3.49%  encoding/json.(*decodeState).unmarshal
+         0     0% 75.54%      0.20s  3.33%  encoding/json.(*decodeState).value
+         0     0% 75.54%      0.14s  2.33%  encoding/json.(*encodeState).marshal
+         0     0% 75.54%      0.14s  2.33%  encoding/json.(*encodeState).reflectValue
+         0     0% 75.54%      0.07s  1.16%  encoding/json.floatEncoder.encode
+         0     0% 75.54%      0.13s  2.16%  encoding/json.structEncoder.encode
+         0     0% 75.54%      0.21s  3.49%  github.com/redis/go-redis/v9.(*Pipeline).Exec
+         0     0% 75.54%      0.21s  3.49%  github.com/redis/go-redis/v9.(*baseClient).generalProcessPipeline
+         0     0% 75.54%      0.20s  3.33%  github.com/redis/go-redis/v9.(*baseClient).generalProcessPipeline.func1
+         0     0% 75.54%      0.21s  3.49%  github.com/redis/go-redis/v9.(*baseClient).processTxPipeline
+         0     0% 75.54%      0.20s  3.33%  github.com/redis/go-redis/v9.(*baseClient).txPipelineProcessCmds
+         0     0% 75.54%      0.21s  3.49%  github.com/redis/go-redis/v9.(*baseClient).withConn
+         0     0% 75.54%      0.21s  3.49%  github.com/redis/go-redis/v9.(*hooksMixin).processTxPipelineHook
+         0     0% 75.54%      0.18s  3.00%  github.com/redis/go-redis/v9/internal/pool.(*Conn).WithWriter
+         0     0% 75.54%         1s 16.64%  internal/poll.(*FD).Read
+         0     0% 75.54%      0.10s  1.66%  internal/poll.(*FD).SetReadDeadline (inline)
+         0     0% 75.54%      2.15s 35.77%  internal/poll.(*FD).Write
+         0     0% 75.54%      3.12s 51.91%  internal/poll.ignoringEINTRIO (inline)
+         0     0% 75.54%      0.07s  1.16%  io.Copy (inline)
+         0     0% 75.54%      0.07s  1.16%  io.CopyN
+         0     0% 75.54%      0.24s  3.99%  main.(*Service).Publisher
+         0     0% 75.54%      0.35s  5.82%  main.(*Service).Worker
+         0     0% 75.54%      0.24s  3.99%  main.(*Service).publish
+         0     0% 75.54%      0.21s  3.49%  main.(*Service).publish.(*Client).TxPipeline.func1
+         0     0% 75.54%      0.35s  5.82%  main.main.func1
+         0     0% 75.54%      0.24s  3.99%  main.main.func2
+         0     0% 75.54%      0.11s  1.83%  main.writeJSON
+         0     0% 75.54%      1.04s 17.30%  net.(*conn).Read
+         0     0% 75.54%      0.10s  1.66%  net.(*netFD).SetReadDeadline (inline)
+         0     0% 75.54%      2.15s 35.77%  net.(*netFD).Write
+         0     0% 75.54%      0.06s     1%  net/http.(*body).readLocked
+         0     0% 75.54%      0.22s  3.66%  net/http.(*chunkWriter).Write
+         0     0% 75.54%      0.22s  3.66%  net/http.(*chunkWriter).writeHeader
+         0     0% 75.54%      0.96s 15.97%  net/http.(*connReader).Read
+         0     0% 75.54%      0.04s  0.67%  net/http.(*connReader).abortPendingRead
+         0     0% 75.54%      0.11s  1.83%  net/http.(*connReader).backgroundRead
+         0     0% 75.54%      0.05s  0.83%  net/http.(*connReader).startBackgroundRead
+         0     0% 75.54%      0.06s     1%  net/http.(*maxBytesReader).Read
+         0     0% 75.54%      2.27s 37.77%  net/http.(*response).finishRequest
+         0     0% 75.54%      0.78s 12.98%  net/http.HandlerFunc.ServeHTTP
+         0     0% 75.54%      0.06s     1%  net/http.Header.WriteSubset (inline)
+         0     0% 75.54%      1.98s 32.95%  net/http.checkConnErrorWriter.Write
+         0     0% 75.54%      0.44s  7.32%  net/http.readRequest
+         0     0% 75.54%      0.08s  1.33%  net/http.readTransfer
+         0     0% 75.54%      0.05s  0.83%  net/textproto.(*Reader).ReadLine (inline)
+         0     0% 75.54%      0.18s  3.00%  net/textproto.(*Reader).ReadMIMEHeader (inline)
+         0     0% 75.54%      0.05s  0.83%  net/url.ParseRequestURI
+         0     0% 75.54%      0.06s     1%  runtime.bgsweep
+         0     0% 75.54%      0.69s 11.48%  runtime.entersyscall
+         0     0% 75.54%      0.69s 11.48%  runtime.entersyscall_sysmon
+         0     0% 75.54%      0.70s 11.65%  runtime.futexwakeup
+         0     0% 75.54%      0.05s  0.83%  runtime.gcBgMarkWorker
+         0     0% 75.54%      0.05s  0.83%  runtime.gcBgMarkWorker.func2
+         0     0% 75.54%      0.05s  0.83%  runtime.gcDrain
+         0     0% 75.54%      0.18s  3.00%  runtime.netpoll
+         0     0% 75.54%      0.66s 10.98%  runtime.notewakeup
+         0     0% 75.54%      0.31s  5.16%  runtime.park_m
+         0     0% 75.54%      0.69s 11.48%  runtime.reentersyscall
+         0     0% 75.54%      0.06s     1%  runtime.slicebytetostring
+         0     0% 75.54%      0.05s  0.83%  runtime.unlock (inline)
+         0     0% 75.54%      0.05s  0.83%  runtime.unlockWithRank (inline)
+         0     0% 75.54%      0.17s  2.83%  runtime/internal/syscall.EpollWait
+         0     0% 75.54%      0.07s  1.16%  strconv.AppendFloat (inline)
+         0     0% 75.54%      0.04s  0.67%  strconv.ryuFtoaShortest
+         0     0% 75.54%      0.04s  0.67%  sync.(*Map).Load
+         0     0% 75.54%      0.99s 16.47%  syscall.Read (inline)
+         0     0% 75.54%      2.14s 35.61%  syscall.Write (inline)
+         0     0% 75.54%      0.99s 16.47%  syscall.read
+         0     0% 75.54%      2.14s 35.61%  syscall.write
+         0     0% 75.54%      0.05s  0.83%  time.AfterFunc

@@ -1,0 +1,243 @@
+{
+  "load": [
+    {
+      "success_rps": 562.5104548699868,
+      "success": 168488,
+      "errors": 0,
+      "rps": 562.5104548699868,
+      "mean_ms": 23.914996913726792,
+      "p50_ms": 12,
+      "p95_ms": 79,
+      "p99_ms": 180,
+      "duration_seconds": 299.52865505218506,
+      "dropped": null,
+      "file": "k8s-final-locust-500.json"
+    },
+    {
+      "dropped": 675,
+      "duration_seconds": 300,
+      "elapsed_seconds": 300.027055676,
+      "errors": 0,
+      "host_header": "",
+      "mean_ms": 58.44508175561316,
+      "method": "POST",
+      "offered": 315000,
+      "p50_ms": 26.600241,
+      "p95_ms": 212.081395,
+      "p99_ms": 431.791756,
+      "status": {
+        "200": 314325
+      },
+      "success": 314325,
+      "success_ratio": 0.9978571428571429,
+      "success_rps": 1047.6555165726134,
+      "target_rps": 1050,
+      "url": "http://10.96.28.66/ingest"
+    }
+  ],
+  "locust": {
+    "success": 168488,
+    "errors": 0,
+    "rps": 562.5104548699868,
+    "mean_ms": 23.914996913726792,
+    "p50_ms": 12,
+    "p95_ms": 79,
+    "p99_ms": 180,
+    "duration_seconds": 299.52865505218506,
+    "dropped": null,
+    "file": "k8s-final-locust-500.json"
+  },
+  "cache_trials": [
+    [
+      {
+        "dropped": 0,
+        "duration_seconds": 20,
+        "elapsed_seconds": 19.990680933,
+        "errors": 0,
+        "host_header": "",
+        "mean_ms": 13.300384934999995,
+        "method": "GET",
+        "offered": 1000,
+        "p50_ms": 6.23867,
+        "p95_ms": 37.655612,
+        "p99_ms": 120.068252,
+        "status": {
+          "200": 1000
+        },
+        "success": 1000,
+        "success_ratio": 1,
+        "success_rps": 50.02330852818679,
+        "target_rps": 50,
+        "url": "http://10.244.0.77:8080/analyze?cache=off"
+      },
+      {
+        "dropped": 0,
+        "duration_seconds": 20,
+        "elapsed_seconds": 19.98697003,
+        "errors": 0,
+        "host_header": "",
+        "mean_ms": 3.371058863000001,
+        "method": "GET",
+        "offered": 1000,
+        "p50_ms": 2.580077,
+        "p95_ms": 8.606089,
+        "p99_ms": 17.031185,
+        "status": {
+          "200": 1000
+        },
+        "success": 1000,
+        "success_ratio": 1,
+        "success_rps": 50.03259616135023,
+        "target_rps": 50,
+        "url": "http://10.244.0.77:8080/analyze"
+      }
+    ],
+    [
+      {
+        "dropped": 0,
+        "duration_seconds": 20,
+        "elapsed_seconds": 19.986616401,
+        "errors": 0,
+        "host_header": "",
+        "mean_ms": 5.6905806519999995,
+        "method": "GET",
+        "offered": 1000,
+        "p50_ms": 4.498626,
+        "p95_ms": 12.255275,
+        "p99_ms": 27.805065,
+        "status": {
+          "200": 1000
+        },
+        "success": 1000,
+        "success_ratio": 1,
+        "success_rps": 50.033481402583305,
+        "target_rps": 50,
+        "url": "http://10.244.0.77:8080/analyze?cache=off"
+      },
+      {
+        "dropped": 0,
+        "duration_seconds": 20,
+        "elapsed_seconds": 19.984350143,
+        "errors": 0,
+        "host_header": "",
+        "mean_ms": 3.544548990999999,
+        "method": "GET",
+        "offered": 1000,
+        "p50_ms": 2.306141,
+        "p95_ms": 7.073276,
+        "p99_ms": 16.124522,
+        "status": {
+          "200": 1000
+        },
+        "success": 1000,
+        "success_ratio": 1,
+        "success_rps": 50.0391552812276,
+        "target_rps": 50,
+        "url": "http://10.244.0.77:8080/analyze"
+      }
+    ],
+    [
+      {
+        "dropped": 0,
+        "duration_seconds": 20,
+        "elapsed_seconds": 19.985090145,
+        "errors": 0,
+        "host_header": "",
+        "mean_ms": 11.006738019000002,
+        "method": "GET",
+        "offered": 1000,
+        "p50_ms": 4.917493,
+        "p95_ms": 29.575726,
+        "p99_ms": 120.745552,
+        "status": {
+          "200": 1000
+        },
+        "success": 1000,
+        "success_ratio": 1,
+        "success_rps": 50.0373024462032,
+        "target_rps": 50,
+        "url": "http://10.244.0.77:8080/analyze?cache=off"
+      },
+      {
+        "dropped": 0,
+        "duration_seconds": 20,
+        "elapsed_seconds": 19.983133177,
+        "errors": 0,
+        "host_header": "",
+        "mean_ms": 2.7801473070000027,
+        "method": "GET",
+        "offered": 1000,
+        "p50_ms": 2.208006,
+        "p95_ms": 6.249625,
+        "p99_ms": 11.982591,
+        "status": {
+          "200": 1000
+        },
+        "success": 1000,
+        "success_ratio": 1,
+        "success_rps": 50.04220264873032,
+        "target_rps": 50,
+        "url": "http://10.244.0.77:8080/analyze"
+      }
+    ]
+  ],
+  "cache_mean_off": 11.006738019000002,
+  "cache_mean_on": 3.371058863000001,
+  "cache_mean_improvement_pct": 69.37277095919947,
+  "cache_p50_off": 4.917493,
+  "cache_p50_on": 2.306141,
+  "cache_p50_improvement_pct": 53.103319109961106,
+  "cache_p95_off": 29.575726,
+  "cache_p95_on": 7.073276,
+  "cache_p95_improvement_pct": 76.08418471282835,
+  "cache_summary": "Среднее GET: 69.37%; p50: 53.10%",
+  "availability": {
+    "dropped": 0,
+    "duration_seconds": 630,
+    "elapsed_seconds": 629.817472833,
+    "errors": 0,
+    "host_header": "",
+    "mean_ms": 34.847680315238094,
+    "method": "GET",
+    "offered": 3150,
+    "p50_ms": 6.542733,
+    "p95_ms": 168.341997,
+    "p99_ms": 353.84763,
+    "status": {
+      "200": 3150
+    },
+    "success": 3150,
+    "success_ratio": 1,
+    "success_rps": 5.001449048135954,
+    "target_rps": 5,
+    "url": "http://10.96.28.66/healthz"
+  },
+  "availability_summary": "Отдельный опрос /healthz: 3150 успешных из 3150 заданий за 630 с, 0 ошибок, 0 пропусков (100.000% успеха). Во время итогового Locust: 1575/1575 за 315 с (100.000%).",
+  "availability_locust": {
+    "dropped": 0,
+    "duration_seconds": 315,
+    "elapsed_seconds": 314.802308668,
+    "errors": 0,
+    "host_header": "",
+    "mean_ms": 13.569518259047614,
+    "method": "GET",
+    "offered": 1575,
+    "p50_ms": 2.964589,
+    "p95_ms": 50.570325,
+    "p99_ms": 214.512949,
+    "status": {
+      "200": 1575
+    },
+    "success": 1575,
+    "success_ratio": 1,
+    "success_rps": 5.003139928243164,
+    "target_rps": 5,
+    "url": "http://10.96.28.66/healthz"
+  },
+  "vcpus": 3,
+  "environment": "Kubuntu 24.04.4, VirtualBox, 3 vCPU, 8602 MB настроенной RAM (около 8327 MiB в Linux), ядро 6.17.0-14-generic; Minikube 1.35.0, драйвер none, Kubernetes 1.32.0, Docker 29.1.3. Генератор и мониторинг работают в той же ВМ. Итоговые Locust и сравнение кэша выполнены при остановленном SDDM (серверный режим).",
+  "image_bytes": 8384664,
+  "from_ms": 1796215125000,
+  "to_ms": 1796215638000,
+  "scope": "Full Kubernetes stack in native Minikube; client measurements through ClusterIP Service"
+}

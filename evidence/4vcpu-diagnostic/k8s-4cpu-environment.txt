@@ -1,0 +1,7 @@
+4
+               total        used        free      shared  buff/cache   available
+Mem:            8330        1985        3875          12        2728        6344
+Swap:              0           0           0
+Linux damir-virtualbox 6.17.0-14-generic #14~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Jan 15 15:52:10 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+NAME               STATUS   ROLES           AGE   VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE             KERNEL-VERSION      CONTAINER-RUNTIME
+damir-virtualbox   Ready    control-plane   22h   v1.32.0   10.0.3.15     <none>        Ubuntu 24.04.4 LTS   6.17.0-14-generic   docker://29.1.3

@@ -1,0 +1,73 @@
+grafana:
+  service:
+    type: NodePort
+    nodePort: 30300
+  adminPassword: highload-lab-only
+  resources:
+    requests: {cpu: 50m, memory: 128Mi}
+    limits: {cpu: 200m, memory: 512Mi}
+  grafana.ini:
+    auth.anonymous:
+      enabled: true
+      org_role: Viewer
+  sidecar:
+    resources:
+      requests: {cpu: 10m, memory: 32Mi}
+      limits: {cpu: 50m, memory: 128Mi}
+    dashboards:
+      enabled: true
+      searchNamespace: ALL
+prometheus:
+  prometheusSpec:
+    retention: 6h
+    resources:
+      requests: {cpu: 100m, memory: 512Mi}
+      limits: {cpu: 500m, memory: 1Gi}
+alertmanager:
+  alertmanagerSpec:
+    image:
+      registry: docker.io
+      repository: prom/alertmanager
+      tag: v0.28.1
+  config:
+    global:
+      resolve_timeout: 5m
+    route:
+      receiver: lab
+      group_by: [alertname]
+      group_wait: 10s
+      group_interval: 30s
+      repeat_interval: 1h
+      routes: []
+    receivers:
+      - name: lab
+      - name: 'null'
+kube-state-metrics:
+  image:
+    registry: docker.io
+    repository: rancher/mirrored-kube-state-metrics-kube-state-metrics
+    tag: v2.15.0
+prometheusOperator:
+  admissionWebhooks:
+    enabled: false
+  tls:
+    enabled: false
+prometheus-node-exporter:
+  image:
+    registry: docker.io
+    repository: prom/node-exporter
+    tag: v1.9.0
+defaultRules:
+  create: false
+kubeApiServer:
+  enabled: false
+kubeControllerManager:
+  enabled: false
+kubeScheduler:
+  enabled: false
+kubeEtcd:
+  enabled: false
+kubeProxy:
+  enabled: false
+coreDns:
+  enabled: false

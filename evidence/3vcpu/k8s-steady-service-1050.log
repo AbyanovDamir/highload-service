@@ -1,0 +1,21 @@
+{
+  "dropped": 0,
+  "duration_seconds": 30,
+  "elapsed_seconds": 30.000967995,
+  "errors": 0,
+  "host_header": "",
+  "mean_ms": 23.716880000603204,
+  "method": "POST",
+  "offered": 31500,
+  "p50_ms": 7.217467,
+  "p95_ms": 99.543177,
+  "p99_ms": 209.685138,
+  "status": {
+    "200": 31500
+  },
+  "success": 31500,
+  "success_ratio": 1,
+  "success_rps": 1049.966121268148,
+  "target_rps": 1050,
+  "url": "http://10.96.28.66/ingest"
+}

@@ -1,0 +1,21 @@
+{
+  "dropped": 0,
+  "duration_seconds": 20,
+  "elapsed_seconds": 20.027323772,
+  "errors": 0,
+  "host_header": "",
+  "mean_ms": 1.8972532250000012,
+  "method": "GET",
+  "offered": 1000,
+  "p50_ms": 1.680485,
+  "p95_ms": 3.757639,
+  "p99_ms": 7.789335,
+  "status": {
+    "200": 1000
+  },
+  "success": 1000,
+  "success_ratio": 1,
+  "success_rps": 49.9317837662409,
+  "target_rps": 50,
+  "url": "http://127.0.0.1:18082/analyze"
+}

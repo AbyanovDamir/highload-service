@@ -1,0 +1,1 @@
+Native Minikube none; same Pod IP: 10.244.0.11; 3 pairs, 50 GET/s, 20 s each

@@ -1,0 +1,23 @@
+?   	highload-service/cmd/load	[no test files]
+=== RUN   TestWindowAndConstantAnomaly
+--- PASS: TestWindowAndConstantAnomaly (0.00s)
+=== RUN   TestSyntheticQuality
+    main_test.go:81: {"accuracy":1,"events":10050,"false_positive_rate":0,"fn":0,"forecast_within_10pct_all":0.7723,"forecast_within_10pct_normal":0.8129473684210526,"fp":0,"mape_all":0.07879510967950526,"mape_normal":0.060501522622611374,"precision":1,"recall":1,"seed":42,"tn":9500,"tp":500,"warmup":50}
+--- PASS: TestSyntheticQuality (0.12s)
+=== RUN   TestHTTPValidation
+--- PASS: TestHTTPValidation (0.03s)
+=== RUN   TestConcurrentSnapshots
+--- PASS: TestConcurrentSnapshots (0.10s)
+=== RUN   TestNormalFalsePositives
+    main_test.go:135: normal_only events=10000 false_positives=568 false_positive_rate=0.056800
+--- PASS: TestNormalFalsePositives (0.05s)
+=== RUN   TestSpeculativeBatchCommit
+--- PASS: TestSpeculativeBatchCommit (0.00s)
+=== RUN   TestCacheFreshnessAndHTTP
+--- PASS: TestCacheFreshnessAndHTTP (0.01s)
+=== RUN   TestActorProcessesEveryEventAndCopiesHistory
+--- PASS: TestActorProcessesEveryEventAndCopiesHistory (0.01s)
+=== RUN   TestRedisSnapshotIntegration
+--- PASS: TestRedisSnapshotIntegration (0.44s)
+PASS
+ok  	highload-service	1.863s
